@@ -96,7 +96,7 @@ def ref_arm() -> None:
         r"Fig.~\ref{fig:learning-curve}, natural prior, tuned per $N$. Mean macro-$F_1$ over",
         rf"{len(runs)} runs, and the paired difference \QSVM{{}} $-$ full-feature model with a $t$-based",
         r"$95\%$ CI. These comparisons belong to no Holm family.}",
-        r"\label{tab:ref-arm}", r"\footnotesize", r"\setlength{\tabcolsep}{3pt}",
+        r"\label{tab:ref-arm}", r"\scriptsize", r"\setlength{\tabcolsep}{3pt}",  # scriptsize: footnotesize tran le 20pt (09-12)
         r"\begin{tabular}{@{}r rr rr l l@{}}", r"\toprule",
         r" & \QSVM{} & XGB, $4$-d & XGB, $122$-d & RF, $122$-d & $\Delta$ vs XGB $122$-d & $\Delta$ vs RF $122$-d \\",
         r"$N$ & \multicolumn{4}{c}{mean macro-$F_1$} & \multicolumn{2}{c}{mean $[95\%$ CI$]$} \\",
