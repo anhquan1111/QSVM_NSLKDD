@@ -108,6 +108,8 @@ GZIP = ["data/nslkdd/processed_data/NSL_KDD_Train_Cleaned.csv"]
 # (tien to trong git, regex LOAI TRU). Chi lay file git dang theo doi.
 TRACKED = [
     ("data/nslkdd/processed_data/c1_", r"\.png$"),
+    # 10 tap train goc (anchor) ma c4_pipeline doc cho gate cua audit_c4
+    ("data/nslkdd/processed_data/multi_run/", None),
     ("results/nslkdd/c1_revision/", None),
     ("results/nslkdd/c2_revision/", r"/figures/"),
     ("results/nslkdd/c3_revision/", r"/eval_subsets/|/figures/|_predictions\.csv$"),
