@@ -176,7 +176,7 @@ qiskit-machine-learning 0.9 · Qiskit Aer 0.17.
 
 | | Trọng tâm | Trạng thái |
 |---|---|---|
-| **Bài 1** | Nhân lượng tử đáng giá ở chế độ nào? | Bản sửa đang được phản biện tại **IEEE TETC** từ 17-09-2026 |
+| **Bài 1** | Nhân lượng tử đáng giá ở chế độ nào? | Đã sửa, đang chuẩn bị nộp tạp chí |
 | **Bài 2** | Xác suất cảnh báo của QSVM đáng tin tới đâu? | Đang được phản biện tại **Security and Privacy** (Wiley) từ 23-09-2026 |
 
 Bài 2 đo độ tin cậy và calibration, đối chiếu với Random Forest, XGBoost, một MLP và
@@ -188,4 +188,4 @@ Tác giả: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen,
 Quan Tran Anh Vo (tác giả liên hệ). Đề tài T2026-02-10TN, Trường Đại học Bách khoa —
 Đại học Đà Nẵng.
 
-Báo cáo revision đầy đủ: [docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md)
+Code, kết quả và bộ kiểm của Bài 1: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.0).

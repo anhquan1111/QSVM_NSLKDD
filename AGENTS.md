@@ -16,9 +16,9 @@ Pipeline chung:
 ### Ba bài báo (xem chi tiết trong `docs/`)
 | | Trọng tâm | Trạng thái | Doc |
 |---|---|---|---|
-| **Paper 1** | Hiệu năng theo regime (khi nào QSVM thắng SVM cổ điển) | **Bị TETC từ chối 11-11-2026** sau bản R1 (TETC cấm nộp lại bài đã bị từ chối); cần chọn tạp chí khác | [docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md) |
-| **Paper 2** | Độ tin cậy / calibration (vs RF, XGBoost) | IJNM desk-reject 05-09-2026; **nộp lại Security and Privacy (Wiley) 23-09-2026, đang chờ phản biện** | [docs/PAPER2_overview.md](docs/PAPER2_overview.md) |
-| **Paper 3** | Bẫy chọn siêu tham số (tuning trap) trên UNSW-NB15 | **Được nhận @ EAI AICON 2026 (26-10-2026)**, đang làm camera-ready | `paper/paper3_aicon/` (chỉ trên máy, gitignore) |
+| **Paper 1** | Hiệu năng theo regime (khi nào QSVM thắng SVM cổ điển) | IEEE TETC **từ chối 11-11-2026** (không nộp lại TETC). **Đang chuẩn bị nộp lại Quantum Machine Intelligence (Springer)**: bản `paper/paper1_qmi/`, kho code công khai `anhquan1111/qmi2026-qsvm-regime-benchmark` tag v1.0. Bản TETC cũ đã gỡ 09-12, sao lưu ở Google Drive `SaoLuu/QSVM_NSLKDD_paper1_TETC` | [docs/PAPER1_KE_HOACH_QMI.md](docs/PAPER1_KE_HOACH_QMI.md) |
+| **Paper 2** | Độ tin cậy / calibration (vs RF, XGBoost) | IJNM desk-reject 05-09-2026; **nộp Security and Privacy (Wiley) 23-09-2026, đang chờ phản biện**. Bản nộp: `paper/paper2_rebuild/` (`paper/paper2/` là bản IJNM cũ) | [docs/PAPER2_overview.md](docs/PAPER2_overview.md) |
+| **Paper 3** | Bẫy chọn siêu tham số (tuning trap) trên UNSW-NB15 | **XONG**: được nhận EAI AICON 2026, camera-ready nộp 27-11, trình bày 5-12-2026. Không sửa nữa | `paper/paper3_aicon/` (chỉ trên máy, gitignore) |
 
 ## Cấu trúc thư mục (tổ chức theo dataset)
 ```
@@ -26,12 +26,13 @@ data/     { nslkdd/, unsw/ }   # raw + processed_data  (raw NSL-KDD bị gitigno
 models/   { nslkdd/, unsw/ }   # artifact: *.pkl, *.joblib, qsvm_cache/ (cache gitignore)
 results/  { nslkdd/, unsw/ }   # metric JSON/CSV + thư mục con c3_multirun/c4_multirun/c4_paper2
 paper/paper1_qmi/figs_revision/ # hình bản QMI (bản TETC paper/paper1/ gỡ 09-12-2026, bản sao ở Google Drive SaoLuu/QSVM_NSLKDD_paper1_TETC)
-notebooks/{ nslkdd/, unsw/ }   # thí nghiệm chính (executable chính của dự án)
-runners/                       # 6 script Paper 2 reliability (import src.reliability)
-src/                           # reliability.py (helper Paper 2) + __init__.py
-scripts/                       # 3 tiện ích: check_notebook, extract_results, read_docx
-docs/                          # tài liệu (2 overview, revision plan, final report, archive)
-paper/    { paper1_qmi/, paper2/ } # LaTeX + PDF (paper2 = bản reliability đã nộp IJNM)
+notebooks/{ nslkdd/, unsw/ }   # C1–C3_revision (Paper 1), tiền xử lý; c4–c6 cũ tháng 5
+src/                           # c4_pipeline.py (pipeline + thống kê của Paper 1, nguồn mọi số trong bài) + reliability.py (Paper 2)
+runners/                       # run_*/analyze_* thí nghiệm, make_* hình/bảng/zip, audit_*/verify_* kiểm số
+                               # (Paper 1: *c4*, *qmi*, make_paper1_figures; Paper 2: *p2_*, *reliability*; Paper 3: *paper3*)
+scripts/                       # build_public_repo_p1/p3 (dựng kho công khai), gói nộp Paper 2, tiện ích notebook
+docs/                          # PAPER1_KE_HOACH_QMI, PAPER1_GD1_KET_QUA, PAPER1_CHON_TAP_CHI, PAPER2_overview
+paper/    { paper1_qmi/, paper2/, paper2_rebuild/ } # LaTeX (paper2_rebuild = bản nộp Security and Privacy)
 config.py                      # ĐƯỜNG DẪN TRUNG TÂM — xem bên dưới
 ```
 
@@ -70,8 +71,8 @@ Thêm gói: `uv add <pkg>` (tự cập nhật pyproject + lock). Cần `requirem
 
 ## Quy tắc git
 - **Không thêm dòng `Co-Authored-By: Claude ...` vào commit message**, và không thêm dòng
-  `Generated with Claude Code` vào mô tả pull request. Repo này **PUBLIC** và gắn với bài
-  báo IEEE TETC; GitHub đọc trailer đó rồi hiện avatar đồng tác giả trên trang commit.
+  `Generated with Claude Code` vào mô tả pull request. Repo này **PUBLIC** và gắn với các
+  bài báo; GitHub đọc trailer đó rồi hiện avatar đồng tác giả trên trang commit.
   Chốt 16-09-2026 sau khi phát hiện 52/161 commit đã mang dòng này.
 - 52 commit cũ vẫn còn dòng đó. Gỡ được bằng `scripts/viet_lai_lich_su.sh`, nhưng lệnh
   đó viết lại toàn bộ commit hash nên phải cân nhắc — hiện **chưa chạy**.

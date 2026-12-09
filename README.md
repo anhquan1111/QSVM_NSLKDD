@@ -180,7 +180,7 @@ qiskit-machine-learning 0.9 · Qiskit Aer 0.17.
 
 | | Focus | Status |
 |---|---|---|
-| **Paper 1** | Where is a quantum kernel worth its cost? | Revised version under review at **IEEE TETC** since 17-09-2026 |
+| **Paper 1** | Where is a quantum kernel worth its cost? | Revised and being prepared for journal submission |
 | **Paper 2** | How far can a quantum kernel's alert probabilities be trusted? | Under review at **Security and Privacy** (Wiley) since 23-09-2026 |
 
 Paper 2 is a calibration and reliability benchmark against Random Forest, XGBoost, an MLP
@@ -193,4 +193,4 @@ Authors: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen, an
 Quan Tran Anh Vo (corresponding author). Supported by The University of Danang — University
 of Science and Technology, project T2026-02-10TN.
 
-Detailed revision report: [docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md)
+Paper 1 code, results and audits: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.0).

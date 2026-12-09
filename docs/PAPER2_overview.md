@@ -1,6 +1,6 @@
 # Paper 2 — Tổng quan (Độ tin cậy / Reliability & Calibration)
 
-> Companion paper đi cùng Paper 1. **Đã nộp** lên IJNM (International Journal of Network
+> Companion paper đi cùng Paper 1. **IJNM desk-reject 05-09-2026; nộp lại Security and Privacy (Wiley) 23-09-2026, đang chờ phản biện** (bản nộp `paper/paper2_rebuild/`). Phần dưới là ghi chép lúc nộp IJNM (International Journal of Network
 > Management, Wiley Q2) — Submission ID `e3282690-e2a0-4bb5-891f-df0cee201a41`,
 > corresponding + submitting author = **Quan Tran Anh Vo**.
 

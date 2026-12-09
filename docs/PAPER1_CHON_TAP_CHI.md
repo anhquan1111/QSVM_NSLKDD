@@ -7,7 +7,7 @@ Privacy (Paper 2 đang ở đó).
 ## Đã chốt (19-11-2026)
 
 **Nộp Quantum Machine Intelligence.** Chủ nhân giao Claude chọn, điều kiện chi phí ngang TETC.
-TETC: không phí tới 12 trang, vượt thì trả phí trang vượt (MOPC, không xin miễn; xem `docs/Review.md`).
+TETC: không phí tới 12 trang, vượt thì trả phí trang vượt (MOPC, không xin miễn; xem `Review.md` ở Google Drive SaoLuu/QSVM_NSLKDD_paper1_TETC/docs_cu).
 QMI: đăng thường không phí, không giới hạn trang, nên chi phí bằng 0, không cao hơn TETC.
 Không chọn đăng mở (Open Choice) vì phần đó mới có APC.
 

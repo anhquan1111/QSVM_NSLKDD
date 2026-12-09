@@ -138,7 +138,7 @@ nhánh tăng mẫu, trong khi bài nói nhánh này "không quyết được" v�
 nhiên: 11/9/22) nhưng tóm tắt vẫn đưa tổng 21/21/68 lên trước. Cách sửa ở GĐ 2: tóm tắt đưa khối tự
 nhiên lên trước, tổng 110 ô để sau.
 
-### Đối chiếu thư từ chối nguyên văn (20-11, `docs/Review_R1_tu_choi.md`)
+### Đối chiếu thư từ chối nguyên văn (20-11, `Review_R1_tu_choi.md`, nay ở Google Drive SaoLuu/QSVM_NSLKDD_paper1_TETC/docs_cu)
 
 | Ý trong thư | Đã có ở | Còn phải làm ở GĐ 2 |
 |---|---|---|
