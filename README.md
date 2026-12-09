@@ -18,34 +18,36 @@ NSL-KDD (41 features) → one-hot (122D) → SelectKBest (K=20) → PCA (n*=4)
 
 ## Headline result
 
-Across **110 controlled comparisons** against six classical baselines (XGBoost, random
-forest, SVM-RBF/poly2/linear, and an entanglement-free quantum control), paired within run
-over ten runs with Holm correction:
+Across **109 controlled comparisons** of the four-qubit ZZ kernel against an entanglement-free
+quantum control and five classical learners (linear, polynomial and RBF SVMs, random forest,
+XGBoost), each paired over ten runs with Wilcoxon tests and Holm correction:
 
 | | Count |
 |---|---|
-| Favour the quantum kernel | **21** |
+| Favour the quantum kernel | **20** |
 | Favour a classical baseline | **21** |
 | Inconclusive | **68** |
 
-There is **no general advantage**. What there *is* is structure worth reporting:
+There is **no general advantage**. What the benchmark does show:
 
-1. **An ordering that reverses with sample size.** Under the natural class prior the quantum
-   kernel is second-worst at *N* = 100 and best at *N* = 10⁴; the paired difference against
-   XGBoost, random forest and SVM-RBF changes sign between *N* = 2 000 and *N* = 5 000 in
-   **6/6** baseline × tuning-arm combinations. Enriching rare attacks twelvefold removes the
-   effect entirely — which is what the original protocol did.
-2. **A selection rule that transfers.** A three-stage lexicographic rule (variance gate →
-   kernel-target alignment gate → cheapest survivor by CNOT count) returns *n*\* = 4 on
-   NSL-KDD and, with no threshold changed, *n*\* = 6 on UNSW-NB15, reproduced on **10/10**
-   independent subsets.
-3. **A measured boundary, with a mechanism.** Spending a larger feature budget forces a wider
-   circuit, and widening destroys the kernel: at *K* = 80 (*n*\* = 8) **all 48** paired
-   comparisons favour the classical model. The cause is visible in the Gram matrix — its
-   off-diagonal dispersion decays about twice as fast for the ZZ map as for its
-   entanglement-free control, matching the pairwise-versus-single-qubit phase-term counting,
-   and it predicts macro-F₁ at *r* = +0.77. This happens under **exact, noiseless**
-   simulation, so it is not a hardware-error effect.
+1. **An ordering that reverses with training size.** On NSL-KDD, on a shared four-component
+   embedding, the quantum kernel is behind XGBoost below 2,000 training records and
+   significantly ahead at 10,000 (at 5,000 only on the pre-set regularisation grid). The
+   reversal survives removal of test records that duplicate training records, but it does not
+   appear on UNSW-NB15, and against XGBoost trained on all 122 features no significant
+   difference was detected from 5,000 records.
+2. **A width rule that transfers, with a caveat.** A gate-cost rule for circuit width, set on
+   NSL-KDD with no threshold changed afterwards, selects six qubits on UNSW-NB15 in **10/10**
+   subsets at tolerance ε ≤ 0.05 (7/10 at ε = 0.1), although eight qubits score higher there
+   on large subsets.
+3. **A measured boundary.** On NSL-KDD an eight-qubit circuit is behind every baseline, the
+   control included, in **all 48** comparisons. Across seven widths, lower off-diagonal
+   dispersion of the ZZ Gram matrix goes with lower macro-F₁ (*r* = +0.77, 95 % CI
+   [+0.04, +0.96]): an association, not a demonstrated cause. This happens under **exact,
+   noiseless** simulation, so it is not a hardware-error effect.
+
+Under feature perturbation the quantum kernel degrades faster than every baseline. All
+kernels were computed by classical simulation; no quantum hardware was used.
 
 ---
 
@@ -71,16 +73,16 @@ Design decision that matters: **`audit_c4.py` does not call the statistics funct
 produced a number to check that number lets a shared bug through both times.
 
 These audits **found four real bugs in our own revision code before publication**, one of
-which had reported *n*\* = 5 instead of 4. They also caught five claims in the previously
-submitted version that did not survive re-measurement — all five are documented and withdrawn
-in the manuscript rather than quietly dropped.
+which had reported *n*\* = 5 instead of 4. They also caught five claims of an earlier
+submitted version that did not survive re-measurement; the current manuscript no longer makes
+them.
 
 **A closed-form kernel instead of gate-by-gate simulation.** Because the ZZ-FeatureMap is
 diagonal in the computational basis after each Hadamard layer, the statevector has a closed
-form and the whole Gram matrix follows from dense linear algebra. This runs **457×–763×
-faster** than the Qiskit path and agrees with it to **1.3 × 10⁻¹⁵** — machine precision. That
-speed-up is what made a sweep over two orders of magnitude in *N*, seven circuit widths and
-two datasets tractable at all.
+form and the whole Gram matrix follows from dense linear algebra. It agrees with the Qiskit
+fidelity kernel to within **6 × 10⁻¹⁵**, near machine precision, and it is fast enough to
+make a sweep over two orders of magnitude in *N*, seven circuit widths and
+two datasets practical on a CPU.
 
 **Finite-shot error and backend-derived noise are applied as separate conditions**, never
 folded into the main results, so sampling error can never be mistaken for the effect under
@@ -134,14 +136,14 @@ paper/paper1_qmi/          Manuscript source (own README)
 paper/paper2/              Companion paper, the version submitted in August 2026
 paper/paper2_rebuild/      Companion paper, the version now under review
 scripts/                   Packaging and housekeeping utilities
-docs/                      Revision report, reviewer letter, supplementary-code index
+docs/                      Planning notes for the papers (in Vietnamese)
 ```
 
 ### Where each result lives
 
 | Result | File |
 |---|---|
-| 110-cell regime map | `results/nslkdd/regime_map_rows.csv` |
+| Regime map (110 rows; the paper counts 109, leaving out one mechanism check) | `results/nslkdd/regime_map_rows.csv` |
 | Training-set-size sweep | `results/nslkdd/c4_revision/c4_pairwise_statistics_natural.csv` |
 | K=80 / n=8 variant | `results/nslkdd/c4_revision/variant_K80n8/` |
 | Dimension-selection rule | `results/nslkdd/c1_revision/c1_ksensitivity.json` |
