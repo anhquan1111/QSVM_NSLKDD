@@ -151,8 +151,8 @@ ipython==9.16.1
 """
 
 # Thu tu tac gia theo paper/paper1_qmi/main.tex.
-AUTHORS = ("Minh Tuan Pham, Phuc Hao Do, Nang Hung Van Nguyen, "
-           "Quang Anh Nguyen, Quan Tran Anh Vo")
+AUTHORS = ("Nang Hung Van Nguyen, Quan Tran Anh Vo, Phuc Hao Do, "
+           "Quang Anh Nguyen, Minh Tuan Pham")
 
 LICENSE = f"""\
 MIT License
