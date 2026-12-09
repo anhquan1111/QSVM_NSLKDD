@@ -88,3 +88,5 @@ paper/paper1/v2_submitted/*.zip
 # trong bai, hoac tim chinh duong link mirror, la ghep duoc bai an danh voi
 # bon tac gia. Giu tren may, khong day len, cho toi khi co ban camera-ready.
 paper/paper3_aicon/
+results/nslkdd/c4_foldcv/cache/
+results/nslkdd/c4_foldcv/logs/

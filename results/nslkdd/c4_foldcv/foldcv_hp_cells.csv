@@ -1,0 +1,491 @@
+n_train,run_id,model,hp_original_here,hp_fold,hp_stored,changed_fold_vs_original_here,original_here_matches_stored,n_rare_train
+100,1,QSVM_ZZ,"{""C"": 1.0}","{""C"": 0.5}","{""C"": 1.0}",True,True,1
+100,1,QSVM_Z,"{""C"": 1.0}","{""C"": 0.5}","{""C"": 1.0}",True,True,1
+100,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,1,SVM_Poly2,"{""svc__C"": 0.3}","{""svc__C"": 1.0}","{""svc__C"": 0.3}",True,True,1
+100,1,SVM_RBF,"{""svc__C"": 0.3}","{""svc__C"": 3.0}","{""svc__C"": 0.3}",True,True,1
+100,1,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,1
+100,1,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",False,True,1
+100,2,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,1
+100,2,QSVM_Z,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,1
+100,2,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,2,SVM_Poly2,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,1
+100,2,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 0.1}","{""svc__C"": 10.0}",True,True,1
+100,2,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,1
+100,2,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,1
+100,3,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,1
+100,3,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,1
+100,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,3,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,3,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,3,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,1
+100,3,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,1
+100,4,QSVM_ZZ,"{""C"": 1.0}","{""C"": 1.0}","{""C"": 1.0}",False,True,1
+100,4,QSVM_Z,"{""C"": 1.0}","{""C"": 1.0}","{""C"": 1.0}",False,True,1
+100,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,4,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,4,SVM_RBF,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,1
+100,4,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,1
+100,4,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,1
+100,5,QSVM_ZZ,"{""C"": 0.1}","{""C"": 0.3}","{""C"": 0.1}",True,True,1
+100,5,QSVM_Z,"{""C"": 0.1}","{""C"": 0.3}","{""C"": 0.1}",True,True,1
+100,5,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,5,SVM_Poly2,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,1
+100,5,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,5,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,1
+100,5,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",False,True,1
+100,6,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,1
+100,6,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,1
+100,6,SVM_Linear,"{""svc__C"": 1.0}","{""svc__C"": 0.1}","{""svc__C"": 1.0}",True,True,1
+100,6,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,6,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,1
+100,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,1
+100,7,QSVM_ZZ,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,1
+100,7,QSVM_Z,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,1
+100,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,7,SVM_Poly2,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,1
+100,7,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,7,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,1
+100,7,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,1
+100,8,QSVM_ZZ,"{""C"": 3.0}","{""C"": 1.0}","{""C"": 3.0}",True,True,1
+100,8,QSVM_Z,"{""C"": 3.0}","{""C"": 1.0}","{""C"": 3.0}",True,True,1
+100,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,8,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,8,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,1
+100,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,1
+100,8,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,False,1
+100,9,QSVM_ZZ,"{""C"": 0.5}","{""C"": 1.0}","{""C"": 0.5}",True,True,1
+100,9,QSVM_Z,"{""C"": 0.5}","{""C"": 1.0}","{""C"": 0.5}",True,True,1
+100,9,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,1
+100,9,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 3.0}","{""svc__C"": 1.0}",True,True,1
+100,9,SVM_RBF,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,1
+100,9,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,1
+100,9,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,1
+100,10,QSVM_ZZ,"{""C"": 3.0}","{""C"": 0.1}","{""C"": 3.0}",True,True,1
+100,10,QSVM_Z,"{""C"": 3.0}","{""C"": 0.1}","{""C"": 3.0}",True,True,1
+100,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 5.0}","{""svc__C"": 0.1}",True,True,1
+100,10,SVM_Poly2,"{""svc__C"": 0.3}","{""svc__C"": 3.0}","{""svc__C"": 0.3}",True,True,1
+100,10,SVM_RBF,"{""svc__C"": 0.3}","{""svc__C"": 1.0}","{""svc__C"": 0.3}",True,True,1
+100,10,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,1
+100,10,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,1
+200,1,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,1,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,1,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 5.0}","{""svc__C"": 0.1}",True,True,2
+200,1,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 1.0}","{""svc__C"": 5.0}",True,True,2
+200,1,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,2
+200,1,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,2
+200,2,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,2,QSVM_Z,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,2,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,2,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,2,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.3}","{""svc__C"": 0.1}",True,True,2
+200,2,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,2
+200,2,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,2
+200,3,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,3,QSVM_Z,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,3,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 0.1}","{""svc__C"": 3.0}",True,True,2
+200,3,SVM_RBF,"{""svc__C"": 1.0}","{""svc__C"": 5.0}","{""svc__C"": 1.0}",True,True,2
+200,3,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,2
+200,3,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,2
+200,4,QSVM_ZZ,"{""C"": 0.5}","{""C"": 0.5}","{""C"": 0.5}",False,True,2
+200,4,QSVM_Z,"{""C"": 0.5}","{""C"": 0.5}","{""C"": 0.5}",False,True,2
+200,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,4,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,4,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 1.0}","{""svc__C"": 0.1}",True,True,2
+200,4,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",False,True,2
+200,4,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,2
+200,5,QSVM_ZZ,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,2
+200,5,QSVM_Z,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,2
+200,5,SVM_Linear,"{""svc__C"": 0.5}","{""svc__C"": 0.3}","{""svc__C"": 0.5}",True,True,2
+200,5,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.5}","{""svc__C"": 0.1}",True,True,2
+200,5,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.5}","{""svc__C"": 0.1}",True,True,2
+200,5,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,2
+200,5,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,2
+200,6,QSVM_ZZ,"{""C"": 0.1}","{""C"": 0.3}","{""C"": 0.1}",True,True,2
+200,6,QSVM_Z,"{""C"": 0.1}","{""C"": 0.3}","{""C"": 0.1}",True,True,2
+200,6,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,6,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,6,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 1.0}","{""svc__C"": 3.0}",True,True,2
+200,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,2
+200,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,2
+200,7,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,7,QSVM_Z,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,2
+200,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,7,SVM_Poly2,"{""svc__C"": 0.5}","{""svc__C"": 1.0}","{""svc__C"": 0.5}",True,True,2
+200,7,SVM_RBF,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,2
+200,7,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,2
+200,7,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",False,True,2
+200,8,QSVM_ZZ,"{""C"": 3.0}","{""C"": 0.5}","{""C"": 3.0}",True,True,2
+200,8,QSVM_Z,"{""C"": 3.0}","{""C"": 0.5}","{""C"": 3.0}",True,True,2
+200,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,8,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 0.5}","{""svc__C"": 1.0}",True,True,2
+200,8,SVM_RBF,"{""svc__C"": 0.5}","{""svc__C"": 0.5}","{""svc__C"": 0.5}",False,True,2
+200,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,2
+200,8,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,2
+200,9,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,9,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,9,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,2
+200,9,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,9,SVM_RBF,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,2
+200,9,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,2
+200,9,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,2
+200,10,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,10,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,2
+200,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 1.0}","{""svc__C"": 0.1}",True,True,2
+200,10,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 1.0}","{""svc__C"": 3.0}",True,True,2
+200,10,SVM_RBF,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,2
+200,10,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,2
+200,10,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,2
+500,1,QSVM_ZZ,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,4
+500,1,QSVM_Z,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,4
+500,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,1,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 3.0}","{""svc__C"": 5.0}",True,True,4
+500,1,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,4
+500,1,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,4
+500,1,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,4
+500,2,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,4
+500,2,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,4
+500,2,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,2,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 1.0}","{""svc__C"": 3.0}",True,True,4
+500,2,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",True,True,4
+500,2,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,4
+500,2,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,4
+500,3,QSVM_ZZ,"{""C"": 0.3}","{""C"": 3.0}","{""C"": 0.3}",True,True,4
+500,3,QSVM_Z,"{""C"": 0.3}","{""C"": 3.0}","{""C"": 0.3}",True,True,4
+500,3,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,4
+500,3,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,4
+500,3,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 3.0}","{""svc__C"": 5.0}",True,True,4
+500,3,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,4
+500,3,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,4
+500,4,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,4
+500,4,QSVM_Z,"{""C"": 0.3}","{""C"": 0.3}","{""C"": 0.3}",False,True,4
+500,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,4,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 3.0}","{""svc__C"": 0.1}",True,True,4
+500,4,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 3.0}","{""svc__C"": 5.0}",True,True,4
+500,4,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,4
+500,4,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,4
+500,5,QSVM_ZZ,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,4
+500,5,QSVM_Z,"{""C"": 0.3}","{""C"": 0.5}","{""C"": 0.3}",True,True,4
+500,5,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,4
+500,5,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 3.0}","{""svc__C"": 5.0}",True,True,4
+500,5,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 0.3}","{""svc__C"": 3.0}",True,True,4
+500,5,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,4
+500,5,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,4
+500,6,QSVM_ZZ,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,4
+500,6,QSVM_Z,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,4
+500,6,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,6,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,6,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,4
+500,6,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,4
+500,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",False,True,4
+500,7,QSVM_ZZ,"{""C"": 1.0}","{""C"": 0.5}","{""C"": 1.0}",True,True,4
+500,7,QSVM_Z,"{""C"": 1.0}","{""C"": 0.5}","{""C"": 1.0}",True,True,4
+500,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,7,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,4
+500,7,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,4
+500,7,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,4
+500,7,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,4
+500,8,QSVM_ZZ,"{""C"": 1.0}","{""C"": 3.0}","{""C"": 1.0}",True,True,4
+500,8,QSVM_Z,"{""C"": 1.0}","{""C"": 3.0}","{""C"": 1.0}",True,True,4
+500,8,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,4
+500,8,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 0.3}","{""svc__C"": 3.0}",True,True,4
+500,8,SVM_RBF,"{""svc__C"": 0.5}","{""svc__C"": 3.0}","{""svc__C"": 0.5}",True,True,4
+500,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,4
+500,8,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,4
+500,9,QSVM_ZZ,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,4
+500,9,QSVM_Z,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,4
+500,9,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,9,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,4
+500,9,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 1.0}","{""svc__C"": 3.0}",True,True,4
+500,9,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,4
+500,9,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,4
+500,10,QSVM_ZZ,"{""C"": 1.0}","{""C"": 0.3}","{""C"": 1.0}",True,True,4
+500,10,QSVM_Z,"{""C"": 1.0}","{""C"": 0.3}","{""C"": 1.0}",True,True,4
+500,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 1.0}","{""svc__C"": 0.1}",True,True,4
+500,10,SVM_Poly2,"{""svc__C"": 0.5}","{""svc__C"": 5.0}","{""svc__C"": 0.5}",True,True,4
+500,10,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",True,True,4
+500,10,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,4
+500,10,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,4
+1000,1,QSVM_ZZ,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,8
+1000,1,QSVM_Z,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,8
+1000,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,1,SVM_Poly2,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,8
+1000,1,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,8
+1000,1,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,8
+1000,1,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,8
+1000,2,QSVM_ZZ,"{""C"": 1.0}","{""C"": 5.0}","{""C"": 1.0}",True,True,8
+1000,2,QSVM_Z,"{""C"": 1.0}","{""C"": 5.0}","{""C"": 1.0}",True,True,8
+1000,2,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,8
+1000,2,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 0.3}","{""svc__C"": 1.0}",True,True,8
+1000,2,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 10.0}","{""svc__C"": 5.0}",True,True,8
+1000,2,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,8
+1000,2,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,False,8
+1000,3,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,8
+1000,3,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,8
+1000,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,3,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,8
+1000,3,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 3.0}","{""svc__C"": 10.0}",True,True,8
+1000,3,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,8
+1000,3,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,False,8
+1000,4,QSVM_ZZ,"{""C"": 1.0}","{""C"": 3.0}","{""C"": 1.0}",True,True,8
+1000,4,QSVM_Z,"{""C"": 1.0}","{""C"": 3.0}","{""C"": 1.0}",True,True,8
+1000,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,4,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,8
+1000,4,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,8
+1000,4,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,8
+1000,4,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,8
+1000,5,QSVM_ZZ,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,8
+1000,5,QSVM_Z,"{""C"": 3.0}","{""C"": 0.3}","{""C"": 3.0}",True,True,8
+1000,5,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,5,SVM_Poly2,"{""svc__C"": 10.0}","{""svc__C"": 3.0}","{""svc__C"": 10.0}",True,True,8
+1000,5,SVM_RBF,"{""svc__C"": 1.0}","{""svc__C"": 0.5}","{""svc__C"": 1.0}",True,True,8
+1000,5,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}",True,True,8
+1000,5,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,8
+1000,6,QSVM_ZZ,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,8
+1000,6,QSVM_Z,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,8
+1000,6,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,6,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,6,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",True,True,8
+1000,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,8
+1000,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,False,8
+1000,7,QSVM_ZZ,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,8
+1000,7,QSVM_Z,"{""C"": 0.5}","{""C"": 3.0}","{""C"": 0.5}",True,True,8
+1000,7,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,8
+1000,7,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.5}","{""svc__C"": 0.1}",True,True,8
+1000,7,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 10.0}","{""svc__C"": 5.0}",True,True,8
+1000,7,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,8
+1000,7,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,8
+1000,8,QSVM_ZZ,"{""C"": 5.0}","{""C"": 1.0}","{""C"": 5.0}",True,True,8
+1000,8,QSVM_Z,"{""C"": 5.0}","{""C"": 1.0}","{""C"": 5.0}",True,True,8
+1000,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,8,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,8,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,8
+1000,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,8
+1000,8,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,False,8
+1000,9,QSVM_ZZ,"{""C"": 0.5}","{""C"": 0.5}","{""C"": 0.5}",False,True,8
+1000,9,QSVM_Z,"{""C"": 0.5}","{""C"": 0.5}","{""C"": 0.5}",False,True,8
+1000,9,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,8
+1000,9,SVM_Poly2,"{""svc__C"": 0.5}","{""svc__C"": 0.1}","{""svc__C"": 0.5}",True,True,8
+1000,9,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 3.0}","{""svc__C"": 5.0}",True,True,8
+1000,9,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,8
+1000,9,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 3.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,8
+1000,10,QSVM_ZZ,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,8
+1000,10,QSVM_Z,"{""C"": 0.5}","{""C"": 0.3}","{""C"": 0.5}",True,True,8
+1000,10,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,8
+1000,10,SVM_Poly2,"{""svc__C"": 10.0}","{""svc__C"": 5.0}","{""svc__C"": 10.0}",True,True,8
+1000,10,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,8
+1000,10,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,8
+1000,10,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,8
+2000,1,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,1,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,1,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,1,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,17
+2000,1,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,1,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,17
+2000,2,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,2,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,2,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.3}","{""svc__C"": 0.3}",False,True,17
+2000,2,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 0.5}","{""svc__C"": 1.0}",True,True,17
+2000,2,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,17
+2000,2,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,True,17
+2000,2,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,17
+2000,3,QSVM_ZZ,"{""C"": 0.5}","{""C"": 1.0}","{""C"": 0.5}",True,True,17
+2000,3,QSVM_Z,"{""C"": 0.5}","{""C"": 1.0}","{""C"": 0.5}",True,True,17
+2000,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,3,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 3.0}","{""svc__C"": 0.1}",True,True,17
+2000,3,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,3,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,3,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,17
+2000,4,QSVM_ZZ,"{""C"": 10.0}","{""C"": 3.0}","{""C"": 10.0}",True,True,17
+2000,4,QSVM_Z,"{""C"": 10.0}","{""C"": 3.0}","{""C"": 10.0}",True,True,17
+2000,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,4,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,4,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,4,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,4,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}",True,True,17
+2000,5,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,5,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,5,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,5,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,5,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,5,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,17
+2000,5,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,False,17
+2000,6,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,6,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,6,SVM_Linear,"{""svc__C"": 0.3}","{""svc__C"": 0.1}","{""svc__C"": 0.3}",True,True,17
+2000,6,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.5}","{""svc__C"": 0.1}",True,True,17
+2000,6,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,17
+2000,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,6,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,17
+2000,7,QSVM_ZZ,"{""C"": 3.0}","{""C"": 10.0}","{""C"": 3.0}",True,True,17
+2000,7,QSVM_Z,"{""C"": 3.0}","{""C"": 10.0}","{""C"": 3.0}",True,True,17
+2000,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,7,SVM_Poly2,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,7,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,17
+2000,7,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,7,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,17
+2000,8,QSVM_ZZ,"{""C"": 3.0}","{""C"": 10.0}","{""C"": 3.0}",True,True,17
+2000,8,QSVM_Z,"{""C"": 3.0}","{""C"": 10.0}","{""C"": 3.0}",True,True,17
+2000,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,8,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 0.3}","{""svc__C"": 1.0}",True,True,17
+2000,8,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,17
+2000,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,17
+2000,8,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,17
+2000,9,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,9,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,17
+2000,9,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,9,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,9,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",True,True,17
+2000,9,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,17
+2000,9,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,17
+2000,10,QSVM_ZZ,"{""C"": 1.0}","{""C"": 1.0}","{""C"": 1.0}",False,True,17
+2000,10,QSVM_Z,"{""C"": 1.0}","{""C"": 1.0}","{""C"": 1.0}",False,True,17
+2000,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,17
+2000,10,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 1.0}","{""svc__C"": 5.0}",True,True,17
+2000,10,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,17
+2000,10,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,17
+2000,10,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}",True,True,17
+5000,1,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,1,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,1,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,1,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 5.0}","{""svc__C"": 10.0}",True,True,41
+5000,1,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,41
+5000,1,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 3.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,False,41
+5000,2,QSVM_ZZ,"{""C"": 5.0}","{""C"": 10.0}","{""C"": 5.0}",True,True,41
+5000,2,QSVM_Z,"{""C"": 5.0}","{""C"": 10.0}","{""C"": 5.0}",True,True,41
+5000,2,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,2,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,2,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 10.0}","{""svc__C"": 5.0}",True,True,41
+5000,2,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,41
+5000,2,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,41
+5000,3,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,3,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,3,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,41
+5000,3,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 5.0}","{""svc__C"": 10.0}",True,True,41
+5000,3,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,41
+5000,3,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,True,41
+5000,4,QSVM_ZZ,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,41
+5000,4,QSVM_Z,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,41
+5000,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,4,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,41
+5000,4,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,41
+5000,4,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",False,True,41
+5000,4,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,False,41
+5000,5,QSVM_ZZ,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,41
+5000,5,QSVM_Z,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,41
+5000,5,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,5,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,41
+5000,5,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,5,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}",True,True,41
+5000,5,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,41
+5000,6,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,6,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,6,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,6,SVM_Poly2,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,41
+5000,6,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 10.0, ""min_samples_leaf"": 2.0}",True,True,41
+5000,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,41
+5000,7,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,7,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,7,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",False,True,41
+5000,7,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 3.0}","{""svc__C"": 10.0}",True,True,41
+5000,7,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,41
+5000,7,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.03, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,41
+5000,8,QSVM_ZZ,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,41
+5000,8,QSVM_Z,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,41
+5000,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,8,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,8,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,41
+5000,8,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,41
+5000,8,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,False,41
+5000,9,QSVM_ZZ,"{""C"": 10.0}","{""C"": 3.0}","{""C"": 10.0}",True,True,41
+5000,9,QSVM_Z,"{""C"": 10.0}","{""C"": 3.0}","{""C"": 10.0}",True,True,41
+5000,9,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,9,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 10.0}","{""svc__C"": 3.0}",True,False,41
+5000,9,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 5.0}",False,False,41
+5000,9,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}",True,True,41
+5000,9,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",False,False,41
+5000,10,QSVM_ZZ,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,10,QSVM_Z,"{""C"": 3.0}","{""C"": 3.0}","{""C"": 3.0}",False,True,41
+5000,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,41
+5000,10,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 1.0}","{""svc__C"": 3.0}",True,True,41
+5000,10,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,41
+5000,10,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 2.0}",True,True,41
+5000,10,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,True,41
+10000,1,QSVM_ZZ,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,1,QSVM_Z,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,1,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,1,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,1,SVM_RBF,"{""svc__C"": 5.0}","{""svc__C"": 10.0}","{""svc__C"": 5.0}",True,True,83
+10000,1,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}",True,True,83
+10000,1,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",False,True,83
+10000,2,QSVM_ZZ,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,83
+10000,2,QSVM_Z,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 5.0}",True,True,83
+10000,2,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,2,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,2,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,2,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,False,83
+10000,2,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,83
+10000,3,QSVM_ZZ,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,83
+10000,3,QSVM_Z,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,83
+10000,3,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,3,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,3,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,3,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,83
+10000,3,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,83
+10000,4,QSVM_ZZ,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,4,QSVM_Z,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,4,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,4,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,83
+10000,4,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,4,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,83
+10000,4,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,83
+10000,5,QSVM_ZZ,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,5,QSVM_Z,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,5,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,5,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,5,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,5,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",False,True,83
+10000,5,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,83
+10000,6,QSVM_ZZ,"{""C"": 10.0}","{""C"": 5.0}","{""C"": 10.0}",True,True,83
+10000,6,QSVM_Z,"{""C"": 10.0}","{""C"": 5.0}","{""C"": 10.0}",True,True,83
+10000,6,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,6,SVM_Poly2,"{""svc__C"": 5.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",False,False,83
+10000,6,SVM_RBF,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,6,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": 10.0, ""min_samples_leaf"": 1.0}",True,False,83
+10000,6,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",True,False,83
+10000,7,QSVM_ZZ,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,7,QSVM_Z,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,7,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,7,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,7,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,7,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,83
+10000,7,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",False,True,83
+10000,8,QSVM_ZZ,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,83
+10000,8,QSVM_Z,"{""C"": 5.0}","{""C"": 5.0}","{""C"": 5.0}",False,True,83
+10000,8,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,8,SVM_Poly2,"{""svc__C"": 1.0}","{""svc__C"": 1.0}","{""svc__C"": 1.0}",False,True,83
+10000,8,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,8,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 200.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}",True,True,83
+10000,8,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,True,83
+10000,9,QSVM_ZZ,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,9,QSVM_Z,"{""C"": 10.0}","{""C"": 10.0}","{""C"": 10.0}",False,True,83
+10000,9,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,9,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 5.0}","{""svc__C"": 3.0}",True,True,83
+10000,9,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 5.0}","{""svc__C"": 5.0}",True,False,83
+10000,9,RandomForest,"{""n_estimators"": 200.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 2.0}",True,False,83
+10000,9,XGBoost,"{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 1.0}",True,False,83
+10000,10,QSVM_ZZ,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 10.0}",True,False,83
+10000,10,QSVM_Z,"{""C"": 5.0}","{""C"": 3.0}","{""C"": 10.0}",True,False,83
+10000,10,SVM_Linear,"{""svc__C"": 0.1}","{""svc__C"": 0.1}","{""svc__C"": 0.1}",False,True,83
+10000,10,SVM_Poly2,"{""svc__C"": 3.0}","{""svc__C"": 3.0}","{""svc__C"": 3.0}",False,True,83
+10000,10,SVM_RBF,"{""svc__C"": 10.0}","{""svc__C"": 10.0}","{""svc__C"": 10.0}",False,True,83
+10000,10,RandomForest,"{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 2.0}","{""n_estimators"": 500.0, ""max_depth"": null, ""min_samples_leaf"": 1.0}","{""n_estimators"": 500.0, ""max_depth"": 20.0, ""min_samples_leaf"": 2.0}",True,False,83
+10000,10,XGBoost,"{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 500.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}","{""n_estimators"": 200.0, ""max_depth"": 5.0, ""learning_rate"": 0.1, ""subsample"": 0.8}",False,False,83

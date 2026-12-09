@@ -167,6 +167,24 @@ $N=10^4$, SVM-RBF in $7$ of $10$ at $N=5000$, SVM-linear at $C=0.03$ in $18$ of 
 keep the pre-set grid for all other results; the lead over XGBoost at $N=5000$ depends on it,
 the lead at $N=10^4$ does not.
 
+% So: results/nslkdd/c4_foldcv/foldcv_summary.json, foldcv_verdict_comparison.csv, foldcv_hp_cells.csv
+% (runners/run_foldcv_sensitivity.py, runners/analyze_foldcv_sensitivity.py).
+\emph{Representation fitted inside the folds.} In the main runs feature selection, projection
+and scaling are fitted on the whole training subset before cross-validation
+(Sec.~\ref{sec:limits}). We repeated the tuning of all $70$ training subsets of the size sweep
+with these steps refitted inside each fold, on the pre-set grids, and scored the full test set
+after refitting on the whole subset. As a reference we also repeated the original procedure on
+the same machine. Fold-internal fitting changes $212$ of the $420$ hyper-parameter choices (the
+\Zmap{} control takes the value of $C$ selected for \QSVM{}), but only $1$ of the $42$
+verdicts: at $N=100$ the comparison with SVM-linear becomes baseline-favourable ($-0.027$ to
+$-0.062$, $p_{\mathrm{Holm}}=0.48$ to $0.029$). At $N=10^4$ \QSVM{} stays significantly ahead of
+XGBoost ($+0.014$, $p_{\mathrm{Holm}}=0.0039$) and of the random forest ($+0.010$,
+$p_{\mathrm{Holm}}=0.037$). The repeated original procedure reproduces $41$ of the $42$ stored
+verdicts. The exception is $N=5000$ against XGBoost: XGBoost selects different
+hyper-parameters in $5$ of the $10$ runs, the mean difference stays at $+0.010$, and
+$p_{\mathrm{Holm}}$ rises from $0.027$ to $0.055$ under both procedures. The lead at $N=5000$
+is therefore fragile even on the pre-set grid; the lead at $N=10^4$ is not.
+
 % So: results/nslkdd/c4_rbf_gamma/rbf_gamma_summary.csv, rbf_gamma_pairwise.csv
 % (runners/run_rbf_gamma.py, runners/analyze_rbf_gamma.py).
 \emph{Width of the RBF kernel.} Everywhere else $\gamma$ is left at its default. We tuned it

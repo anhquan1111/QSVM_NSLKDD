@@ -25,7 +25,8 @@ map.
 The map contains three findings that can be tested on other data. First, on NSL-KDD and on the
 shared four-component embedding, the difference between the quantum kernel and XGBoost changes
 sign between $N=2000$ and $N=5000$ and is significant at $N=10^4$; at $N=5000$ it is significant
-only on the pre-set grid for $C$. It remains after duplicated test records are removed. On
+only in the stored runs on the pre-set grid for $C$. Refitting the representation inside the
+validation folds changes $1$ of the $42$ training-size verdicts. It remains after duplicated test records are removed. On
 UNSW-NB15 the sign does not change; the gap to XGBoost only narrows, from $-0.090$ at $N=100$ to $-0.020$
 at $N=10^4$. On NSL-KDD, against SVM-RBF no training-set size gives a significant difference on the pre-set
 grid with the default RBF width, and against XGBoost given all $122$ features

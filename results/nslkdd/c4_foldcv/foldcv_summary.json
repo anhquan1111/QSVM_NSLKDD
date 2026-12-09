@@ -1,0 +1,33 @@
+{
+ "stats_path_reproduces_stored_file": true,
+ "verdicts_stored": {
+  "QSVM-favorable": 11,
+  "classical-favorable": 9,
+  "inconclusive": 22
+ },
+ "verdicts_original_cv_here": {
+  "QSVM-favorable": 10,
+  "classical-favorable": 9,
+  "inconclusive": 23
+ },
+ "verdicts_fold_cv": {
+  "QSVM-favorable": 10,
+  "classical-favorable": 10,
+  "inconclusive": 22
+ },
+ "cells_changed_fold_vs_original_here": 1,
+ "cells_changed_fold_vs_stored": 2,
+ "cells_changed_original_here_vs_stored": 1,
+ "hp_choices_changed_fold_vs_original_here": 212,
+ "hp_choices_total_excl_QSVM_Z": 420,
+ "hp_original_here_mismatch_stored_all_models": 31,
+ "hp_changes_by_model": {
+  "QSVM_ZZ": 39,
+  "QSVM_Z": 39,
+  "SVM_Linear": 6,
+  "SVM_Poly2": 28,
+  "SVM_RBF": 29,
+  "RandomForest": 55,
+  "XGBoost": 55
+ }
+}
