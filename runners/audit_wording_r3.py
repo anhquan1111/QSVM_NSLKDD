@@ -13,7 +13,7 @@
 
 Moi cau vi pham in ra kem file:dong. Het vi pham -> exit 0.
 
-    uv run python runners/audit_wording_r3.py                    # paper/paper1
+    uv run python runners/audit_wording_r3.py                    # paper/paper1_qmi
     uv run python runners/audit_wording_r3.py paper/paper1_qmi   # ban viet lai
 """
 
@@ -109,7 +109,7 @@ def sentences(path: Path) -> list[tuple[int, str]]:
 
 
 def main() -> int:
-    base = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "paper/paper1")
+    base = ROOT / (sys.argv[1] if len(sys.argv) > 1 else "paper/paper1_qmi")
     files = sorted(base.glob("sections/*.tex")) + sorted(base.glob("*.tex"))
     # Bo thu phan hoi, ban chu thich, va danh muc tham khao (ten bai Thanasilp
     # 2024 co chu "Exponential concentration" -- trich ten bai thi duoc)

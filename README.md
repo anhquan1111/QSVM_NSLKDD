@@ -57,7 +57,7 @@ published number from the raw artifacts and fail loudly on any mismatch:
 ```bash
 python runners/audit_c4.py              # 100/100  every published statistic
 python runners/audit_figures.py         #  36      every number plotted on a figure
-python runners/audit_prose.py           # 134/134  every number written in the manuscript text
+python runners/audit_wording_r3.py      #   0      wording violations in the manuscript text
 python runners/verify_lemma1.py         #  15/15   the kernel expansion, against the exact kernel
 python runners/verify_noise10.py        #  40/40   the ten-run noise check, incl. Holm thresholds
 
@@ -123,14 +123,14 @@ runners/                   One script, one job
   ├── run_gram_concentration.py   Gram-matrix concentration measurement
   ├── run_hardware_kernel.py      Real-QPU execution path (dry-run verified)
   ├── make_paper1_figures.py      Generates the nine manuscript figures
-  └── make_overleaf_zip.py        Packages the manuscript for Overleaf
+  └── make_qmi_zip.py            Packages the manuscript for Overleaf
 
 configs/c4_protocol.json   Frozen protocol: seeds, N grid, nesting rule
 data/    { nslkdd/, unsw/ }   raw + preprocessed
 models/  { nslkdd/, unsw/ }   fitted transformers (joblib) + Gram matrices (npy)
 results/ { nslkdd/, unsw/ }   JSON/CSV artifacts  ← the source of every number in the paper
 
-paper/paper1/              Manuscript source (own README)
+paper/paper1_qmi/          Manuscript source (own README)
 paper/paper2/              Companion paper, the version submitted in August 2026
 paper/paper2_rebuild/      Companion paper, the version now under review
 scripts/                   Packaging and housekeeping utilities
@@ -151,11 +151,10 @@ docs/                      Revision report, reviewer letter, supplementary-code 
 
 ### Figures
 
-Only the figures in **`paper/paper1/figs_revision/`** belong to the current version. Anything
+Only the figures in **`paper/paper1_qmi/figs_revision/`** belong to the current version. Anything
 under `results/*/c3_multirun/`, `results/*/c4_multirun/` or `data/*/processed_data/` was
 produced by the **earlier** protocol — five seeds, asymmetric tuning, no tree ensembles — and
-contradicts the manuscript. See `paper/paper1/figs_revision/MANIFEST.md` for per-figure
-provenance.
+contradicts the manuscript. `runners/audit_figures.py` lists the source files of each figure.
 
 > **On repository size.** Kernel-matrix caches (`results/*/{c3,c4}_revision/cache/`) are
 > **not** tracked — 1.7 GB and regenerable. Notebooks recompute them on demand, and every
@@ -194,6 +193,4 @@ Authors: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen, an
 Quan Tran Anh Vo (corresponding author). Supported by The University of Danang — University
 of Science and Technology, project T2026-02-10TN.
 
-Detailed revision report and the point-by-point reviewer response:
-[docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md) ·
-[paper/paper1/response_letter.tex](paper/paper1/response_letter.tex)
+Detailed revision report: [docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md)

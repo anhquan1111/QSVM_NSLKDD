@@ -1,9 +1,8 @@
 """Dong goi ban Paper 1 cho Quantum Machine Intelligence de tai len Overleaf.
 
 Goi chua main.tex cua paper/paper1_qmi/ va moi file no can (\\input,
-\\includegraphics), lan theo de quy. File nao khong co trong paper1_qmi/ thi
-lay tu paper/paper1/ (hinh figs_revision/, bang so tables/) va dat o CUNG
-duong dan tuong doi -- nen trong goi moi duong dan deu dung nhu luc viet.
+\\includegraphics), lan theo de quy, giu nguyen duong dan tuong doi. Moi file
+deu lay tu paper/paper1_qmi/: ban TETC paper/paper1/ da go khoi repo 09-12.
 
     uv run python runners/make_qmi_zip.py
     -> paper/paper1_qmi/build/Paper1_QMI_overleaf.zip
@@ -21,7 +20,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 QMI = ROOT / "paper/paper1_qmi"
-OLD = ROOT / "paper/paper1"
 OUT = QMI / "build/Paper1_QMI_overleaf.zip"
 
 # File cua mau Springer: khong duoc \input nen phai them tay
@@ -37,12 +35,11 @@ def strip_comments(text: str) -> str:
 
 
 def resolve(rel: str, exts: tuple[str, ...]) -> Path | None:
-    """Tim file theo thu tu: paper1_qmi/ truoc, paper1/ sau."""
-    for base in (QMI, OLD):
-        for ext in exts:
-            p = base / (rel + ext)
-            if p.is_file():
-                return p
+    """Tim file trong paper1_qmi/, thu lan luot cac duoi."""
+    for ext in exts:
+        p = QMI / (rel + ext)
+        if p.is_file():
+            return p
     return None
 
 
@@ -89,12 +86,12 @@ def main() -> int:
     with zipfile.ZipFile(OUT, "w", zipfile.ZIP_DEFLATED) as z:
         for arc, p in sorted(files.items()):
             z.write(p, arc)
-    from_old = sorted(a for a, p in files.items() if OLD in p.parents)
+    outside = sorted(a for a, p in files.items() if QMI not in p.parents)
     print(f"Ghi {OUT.relative_to(ROOT)}: {len(files)} file "
-          f"({len(from_old)} lay tu paper/paper1/)")
-    for a in from_old:
-        print("  tu paper1:", a)
-    return 0
+          f"({len(outside)} file ngoai paper/paper1_qmi/)")
+    for a in outside:
+        print("  LOI ngoai paper1_qmi:", a)
+    return 1 if outside else 0
 
 
 if __name__ == "__main__":

@@ -132,12 +132,10 @@ git push --force --all
 
 echo
 echo "== 8. Con phai lam bang tay =="
-echo "   a. Cap nhat commit hash trong paper/paper1/sections/04_setup.tex:"
-echo "      hash cu 19beb18 khong con ton tai. Hash moi cua HEAD:"
-echo "      $(git rev-parse --short HEAD)"
-echo "      (nen cap nhat lai lan nua ngay truoc khi nop)"
-echo "   b. Bao Quang Anh va cac thanh vien khac clone lai repo."
-echo "   c. Neu muon chac GitHub khong con cache commit cu: mo issue voi"
+# Buoc cap nhat hash trong paper/paper1/sections/04_setup.tex da bo (09-12): ban TETC
+# da go khoi repo, ban QMI tro toi repo cong khai rieng, khong ghi hash cua repo nay.
+echo "   a. Bao Quang Anh va cac thanh vien khac clone lai repo."
+echo "   b. Neu muon chac GitHub khong con cache commit cu: mo issue voi"
 echo "      GitHub Support, keo theo danh sach hash cu."
 echo
 echo "Xong."

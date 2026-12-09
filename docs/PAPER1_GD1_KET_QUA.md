@@ -75,7 +75,7 @@ phải thay bằng kết quả mục này.
 
 ## Máy kiểm chữ: `runners/audit_wording_r3.py`
 
-`uv run python runners/audit_wording_r3.py [thư mục bài]` (mặc định `paper/paper1`). Bắt bốn loại:
+`uv run python runners/audit_wording_r3.py [thư mục bài]` (mặc định `paper/paper1_qmi`; `paper/paper1` đã gỡ 09-12). Bắt bốn loại:
 "exponential" nói về số đo của ta; câu nhân quả nối độ tập trung với kết quả; "parity / on par /
 tied"; chỗ nhắc phản biện hay bản đã nộp. Ở GĐ 2 chạy trên bản viết lại, phải ra 0.
 

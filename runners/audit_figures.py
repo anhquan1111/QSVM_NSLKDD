@@ -1,4 +1,4 @@
-"""Soat 9 hinh cua ban revision: so lieu co dung artifact khong, va co phai
+"""Soat 9 hinh cua Paper 1 (ban QMI, paper/paper1_qmi/figs_revision): so lieu co dung artifact khong, va co phai
 hinh THAT sinh ra tu lan chay hay khong.
 
 Hai cau hoi tach bach:
@@ -28,7 +28,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / "src"), str(ROOT / "runners")]
 
-FIGS = ROOT / "paper" / "paper1" / "figs_revision"
+FIGS = ROOT / "paper" / "paper1_qmi" / "figs_revision"
 NSL = ROOT / "results/nslkdd"
 UNSW = ROOT / "results/unsw"
 
@@ -125,8 +125,8 @@ def audit_provenance() -> None:
             newer.append(script)
 
         if newer:
-            rel = [f"paper/paper1/figs_revision/{name}.pdf",
-                   f"paper/paper1/figs_revision/{name}.png",
+            rel = [f"paper/paper1_qmi/figs_revision/{name}.pdf",
+                   f"paper/paper1_qmi/figs_revision/{name}.png",
                    f"runners/{script}", *sources]
             if _worktree_clean([p for p in rel if (ROOT / p).exists()]):
                 skip(f"{name}: xuat xu",
@@ -143,32 +143,34 @@ def audit_provenance() -> None:
 # ---------------------------------------------------------------------------
 def audit_schematics() -> None:
     print("\n" + "=" * 78)
+    # Ban TETC co ba hinh so do (fig1-3); ban QMI khong co, nhung cac hang so
+    # nay van nam trong than bai (Sec. 3) nen van kiem, giu tong 36 muc.
     print("B1. HANG SO DUNG TRONG BAI -- doi chieu voi code va du lieu")
     print("=" * 78)
     import c4_pipeline as c4
 
     fm = c4.build_feature_map("ZZ", n_qubits=4, reps=2, entanglement="full")
     n_cx = dict(fm.decompose().count_ops()).get("cx", 0)
-    check("Fig 1: so CNOT ghi '24' khop Qiskit", n_cx == 24, f"count_ops -> {n_cx}")
+    check("Bai: so CNOT ghi '24' khop Qiskit", n_cx == 24, f"count_ops -> {n_cx}")
 
     spec = c4.get_spec("nslkdd")
-    check("Fig 3: 'K=20' khop DatasetSpec", spec.select_k == 20, f"select_k={spec.select_k}")
-    check("Fig 3: 'n*=4' khop DatasetSpec", spec.n_qubits == 4, f"n_qubits={spec.n_qubits}")
+    check("Bai: 'K=20' khop DatasetSpec", spec.select_k == 20, f"select_k={spec.select_k}")
+    check("Bai: 'n*=4' khop DatasetSpec", spec.n_qubits == 4, f"n_qubits={spec.n_qubits}")
 
     df = c4.read_table(ROOT / spec.processed_dir / spec.train_file)
     from config import LABEL_COLS
     n_feat = len([c for c in df.columns if c not in LABEL_COLS])
-    check("Fig 3: '122 dims after OHE' khop du lieu", n_feat == 122, f"{n_feat} dac trung")
+    check("Bai: '122 dims after OHE' khop du lieu", n_feat == 122, f"{n_feat} dac trung")
     del df
 
     sel = json.loads((UNSW / "c4_revision/u1_c1_selection_unsw.json").read_text())
-    check("Fig 2: 'Figs. 4-5' cho C1 -- n* NSL=4, UNSW=6",
+    check("Bai: C1 chon n* NSL=4, UNSW=6",
           sel["nslkdd_selected_n"] == 4 and sel["selected_n"] == 6,
           f"NSL {sel['nslkdd_selected_n']}, UNSW {sel['selected_n']}")
 
     c2 = pd.read_csv(NSL / "c2_revision/c2_per_run.csv")
-    check("Fig 2: C2 ghi '10 runs'", c2.run_id.nunique() == 10, f"{c2.run_id.nunique()} run")
-    check("Fig 2: C2 ghi 'N_train=1000'",
+    check("Bai: C2 ghi '10 runs'", c2.run_id.nunique() == 10, f"{c2.run_id.nunique()} run")
+    check("Bai: C2 ghi 'N_train=1000'",
           json.loads((NSL / "c2_revision/c2_summary.json").read_text())["train_size"] == 1000,
           "")
 

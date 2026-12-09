@@ -7,8 +7,8 @@ che do toan.
 
     python runners/check_latex.py
 
-Doc tu \\input cua main_revision.tex nen chi kiem dung nhung manh thuc su
-duoc dua vao ban thao -- main.tex cu (dung de doi chieu) khong bi tinh.
+Doc tu \\input cua paper/paper1_qmi/main.tex (ban QMI; ban TETC paper/paper1/ da
+go 09-12) nen chi kiem dung nhung manh thuc su duoc dua vao ban thao.
 """
 
 from __future__ import annotations
@@ -19,7 +19,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-MAIN = ROOT / "paper/paper1/main_revision.tex"
+MAIN = ROOT / "paper/paper1_qmi/main.tex"
 
 BS = chr(92)
 CMD = re.compile(BS + BS + r"([A-Za-z]+)")
@@ -97,8 +97,8 @@ def inputs_of(path: Path, seen: set[Path] | None = None) -> list[Path]:
     got = []
     # LaTeX phan giai \input theo thu muc cua TAI LIEU CHINH (noi chay
     # pdflatex), khong phai theo thu muc cua file dang chua lenh do. Nen
-    # \input{figs_revision/x} viet trong sections/05_results.tex van tro dung
-    # toi paper/paper1/figs_revision/x.
+    # \input{figs/x} viet trong sections/04_results.tex van tro dung
+    # toi paper/paper1_qmi/figs/x.
     base = MAIN_DIR[0] if MAIN_DIR else path.parent
     for t in re.findall(BS + BS + r"input\{([^}]*)\}", text):
         for cand in (base / t, base / (t + ".tex"),

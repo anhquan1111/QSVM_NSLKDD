@@ -12,7 +12,7 @@ Viết 19-11-2026. Tạp chí đã chốt: xem `docs/PAPER1_CHON_TAP_CHI.md`.
 
 GĐ 0 (chọn tạp chí) đã xong.
 
-**Gốc để sửa:** `paper/paper1/` (bản hoàn chỉnh = bản R1 đã nộp + hình sửa chồng chữ + nhiễu 10 run).
+**Gốc để sửa:** `paper/paper1/` (gỡ khỏi repo 09-12-2026; bản sao ở Google Drive `SaoLuu/QSVM_NSLKDD_paper1_TETC`) (bản hoàn chỉnh = bản R1 đã nộp + hình sửa chồng chữ + nhiễu 10 run).
 `paper/paper1/v2_submitted/` đóng băng, không sửa. GĐ 1 chỉ sinh số liệu và danh sách câu cần đổi;
 câu chữ áp vào bài ở GĐ 2 (viết lại một lần, không sửa hai lần).
 
@@ -273,6 +273,8 @@ và bỏ (b) "chủ nhân tự viết, Claude chỉ soát" vì tốn thời gian
 
 ## Cần chủ nhân
 
+- **09-12 đổi:** bỏ repo `haodpsut` (tài khoản người khác); link trong bài trỏ repo công khai mới
+  `anhquan1111/qmi2026-qsvm-regime-benchmark`, dựng bằng `scripts/build_public_repo_p1.py`. Mục dưới là kế hoạch cũ.
 - **Repo code ghi trong bài (chốt 20-11):** dùng repo phát hành `haodpsut/nisq-qsvm-nids-benchmark` (đã ở bản
   TETC, tag `tetc-r1`), không dùng repo làm việc `anhquan1111/QSVM_NSLKDD` (lịch sử còn hợp đồng PII). Chủ nhân
   không có quyền ghi repo đó: anh Phúc Hảo (hoặc người được cấp quyền) làm trước khi nộp:

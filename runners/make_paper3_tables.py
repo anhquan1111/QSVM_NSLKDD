@@ -201,7 +201,7 @@ def to_latex(df: pd.DataFrame) -> str:
 def write_macros(df: pd.DataFrame, totals: dict, extra: dict) -> str:
     """Moi con so bai trich dan deu phai di qua day.
 
-    Cung khuon voi `paper/paper1/tables/ref_arm_macros.tex`: prose khong bao
+    Cung khuon voi `paper/paper1_qmi/tables/ref_arm_macros.tex`: prose khong bao
     gio viet so truc tiep, nen sua artifact la bai tu doi theo, va
     `audit_paper3.py` chi phai doi chieu MOT cho.
     """

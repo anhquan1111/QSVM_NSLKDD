@@ -25,13 +25,13 @@ Pipeline chung:
 data/     { nslkdd/, unsw/ }   # raw + processed_data  (raw NSL-KDD bị gitignore, auto-download)
 models/   { nslkdd/, unsw/ }   # artifact: *.pkl, *.joblib, qsvm_cache/ (cache gitignore)
 results/  { nslkdd/, unsw/ }   # metric JSON/CSV + thư mục con c3_multirun/c4_multirun/c4_paper2
-paper/paper1/figs_revision/   # hình của bản revision (reports/ cũ đã gỡ)
+paper/paper1_qmi/figs_revision/ # hình bản QMI (bản TETC paper/paper1/ gỡ 09-12-2026, bản sao ở Google Drive SaoLuu/QSVM_NSLKDD_paper1_TETC)
 notebooks/{ nslkdd/, unsw/ }   # thí nghiệm chính (executable chính của dự án)
 runners/                       # 6 script Paper 2 reliability (import src.reliability)
 src/                           # reliability.py (helper Paper 2) + __init__.py
 scripts/                       # 3 tiện ích: check_notebook, extract_results, read_docx
 docs/                          # tài liệu (2 overview, revision plan, final report, archive)
-paper/    { paper1/, paper2/ } # LaTeX + PDF (paper2 = bản reliability đã nộp IJNM)
+paper/    { paper1_qmi/, paper2/ } # LaTeX + PDF (paper2 = bản reliability đã nộp IJNM)
 config.py                      # ĐƯỜNG DẪN TRUNG TÂM — xem bên dưới
 ```
 

@@ -1,10 +1,12 @@
-"""Sinh cac hinh cho ban revision cua paper 1 (TETC-2026-05-0252).
+"""Sinh 9 hinh du lieu (fig4-fig12) cua Paper 1, ban nop Quantum Machine Intelligence.
 
-Chay:  python runners/make_paper1_figures.py         (ban TETC, nhu cu)
-       python runners/make_paper1_figures.py --qmi   (ban QMI, 9 hinh fig4-12)
-Xuat:  paper/paper1/figs_revision/fig{4..12}_*.{pdf,png}  (ban TETC)
-       paper/paper1_qmi/figs_revision/fig{4..12}_*.{pdf,png}  (ban QMI: khong
-       tieu de lon, khong dong chu dau hinh -- caption cua bai da noi viec do)
+Chay:  python runners/make_paper1_figures.py   (co the them --qmi, nhu nhau)
+Xuat:  paper/paper1_qmi/figs_revision/fig{4..12}_*.{pdf,png}  (khong tieu de
+       lon, khong dong chu dau hinh -- caption cua bai da noi viec do)
+
+09-12: ban TETC (paper/paper1/) da go khoi repo. Nhanh `qmi=False` trong tung
+ham van giu (ve them tieu de lon) nhung mac dinh la ban QMI va moi hinh deu
+ghi vao paper/paper1_qmi/figs_revision/.
 
 Ghi chu ve mau. Bang mau da qua `scripts/validate_palette.js` cua skill dataviz:
 bon slot duoc nhan manh (blue/orange/aqua/violet) dat moi nguong all-pairs o
@@ -15,7 +17,6 @@ khong bao gio chi dua vao mau -- dieu bat buoc voi ban in den trang.
 
 from __future__ import annotations
 
-import sys
 import json
 from pathlib import Path
 
@@ -30,8 +31,8 @@ mpl.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "paper" / "paper1" / "figs_revision"
-OUT.mkdir(parents=True, exist_ok=True)
+# Khong mkdir luc import: audit_figures.py import file nay.
+OUT = ROOT / "paper" / "paper1_qmi" / "figs_revision"
 
 # --------------------------------------------------------------------------
 # Token
@@ -239,7 +240,7 @@ QMI_NSTAR_LABEL = {
 }
 
 
-def figure5(qmi: bool = False):
+def figure5(qmi: bool = True):
     _assert_nsl_c1_matches_artifact()
     unsw = pd.read_csv(ROOT / "results/unsw/c4_revision/u1_dimension_metrics.csv")
     sel = json.loads((ROOT / "results/unsw/c4_revision/u1_c1_selection_unsw.json").read_text())
@@ -433,7 +434,7 @@ def _curve_legend(fig, y, ncol=7):
                handlelength=2.4, columnspacing=1.1, labelcolor=INK_2)
 
 
-def figure9(qmi: bool = False):
+def figure9(qmi: bool = True):
     base = ROOT / "results/nslkdd/c4_revision"
     nat = load_curve(base / "c4_per_run_natural_refit_per_N.csv", "tuned_per_N", "full_kddtest_plus")
     mat = load_curve(base / "c4_per_run_matched_refit_per_N.csv", "tuned_per_N", "full_kddtest_plus")
@@ -487,7 +488,7 @@ def figure9(qmi: bool = False):
     return save(fig, "fig9_learning_curve_nslkdd", out=_out(qmi))
 
 
-def figure11(qmi: bool = False):
+def figure11(qmi: bool = True):
     base = ROOT / "results/unsw/c4_revision"
     cur = load_curve(base / "c4_per_run_unsw_natural_refit_per_N.csv", "tuned_per_N", "full_test")
     pairs = load_pairs(base / "c4_pairwise_statistics_natural.csv", "tuned_per_N", "full_test")
@@ -554,11 +555,11 @@ QMI_OUT = ROOT / "paper" / "paper1_qmi" / "figs_revision"
 
 
 def _out(qmi: bool):
-    """Thu muc ghi hinh: ban QMI vao paper1_qmi/figs_revision, ban cu giu OUT."""
-    return QMI_OUT if qmi else None
+    """Thu muc ghi hinh: moi ban deu vao paper1_qmi/figs_revision."""
+    return QMI_OUT
 
 
-def _row_label(r, qmi: bool = False) -> str:
+def _row_label(r, qmi: bool = True) -> str:
     key = (r.contribution, r.metric)
     if qmi and r.metric == MECHANISM_METRIC:
         return "KTA,  ZZ $-$ Z  (not counted)"
@@ -582,7 +583,7 @@ def _row_label(r, qmi: bool = False) -> str:
     return f"{pool},  $N$ = {fmt_n(int(r.condition.split('=')[1]))}"
 
 
-def figure10(qmi: bool = False):
+def figure10(qmi: bool = True):
     d = pd.read_csv(ROOT / "results/nslkdd/regime_map_rows.csv")
     d["row"] = d.apply(_row_label, axis=1, qmi=qmi)
     cols = ["QSVM_Z", "SVM_Linear", "SVM_Poly2", "SVM_RBF", "RandomForest", "XGBoost"]
@@ -665,7 +666,7 @@ def figure10(qmi: bool = False):
 # --------------------------------------------------------------------------
 # Fig 4 -- quet K cho tang SelectKBest
 # --------------------------------------------------------------------------
-def figure4(qmi: bool = False):
+def figure4(qmi: bool = True):
     """Quet K: (a) K mua duoc gi ve do chinh xac, (b) K doi lai bao nhieu qubit.
 
     Hinh cu chi quet K trong {4, 6, 8, 10, 20} roi goi K=20 la "elbow". Mo rong
@@ -748,7 +749,7 @@ def figure4(qmi: bool = False):
 # --------------------------------------------------------------------------
 # Fig 6 -- ablation entanglement (thay hinh KTA cu)
 # --------------------------------------------------------------------------
-def figure6(qmi: bool = False):
+def figure6(qmi: bool = True):
     """Ablation ZZ vs Z, tu du lieu C2 revision (10 run, ghep cap theo run).
 
     Hinh cu ve KTA cua ca nam kernel voi thanh sai so tren 5 run. Ban revision
@@ -821,7 +822,7 @@ def figure6(qmi: bool = False):
 # --------------------------------------------------------------------------
 # Fig 7 -- phan bo F1 tung run cho ca bay model
 # --------------------------------------------------------------------------
-def figure7(qmi: bool = False):
+def figure7(qmi: bool = True):
     """Phan bo F1 tung run, 10 run, ca bay model -- co ca RF va XGBoost."""
     d = pd.read_csv(ROOT / "results/nslkdd/c2_revision/c2_per_run.csv")
     order = d.groupby("model")["f1_macro"].mean().sort_values().index.tolist()
@@ -863,7 +864,7 @@ def figure7(qmi: bool = False):
 # --------------------------------------------------------------------------
 # Fig 8 -- dich chuyen prior lop
 # --------------------------------------------------------------------------
-def figure8(qmi: bool = False):
+def figure8(qmi: bool = True):
     """Dich chuyen prior lop, tu C3 revision (10 run, 7 model, 3 dieu kien)."""
     d = pd.read_csv(ROOT / "results/nslkdd/c3_revision/c3_prior_shift_per_run.csv")
     frac = {"attack_30pct": 30, "attack_50pct": 50, "attack_70pct": 70}
@@ -929,7 +930,7 @@ def figure8(qmi: bool = False):
 # --------------------------------------------------------------------------
 # Fig 12 -- mo rong mach lam hong loi the, va do duoc vi sao
 # --------------------------------------------------------------------------
-def figure12(qmi: bool = False):
+def figure12(qmi: bool = True):
     """Chay lai C4 o K=80 (luat C1 doi hoi n*=8) va do do tap trung cua Gram.
 
     Day la cau tra loi truc tiep cho R3-4 ("tat ca thi nghiem deu o so qubit
@@ -1051,23 +1052,10 @@ def figure12(qmi: bool = False):
 
 
 if __name__ == "__main__":
-    if "--qmi" in sys.argv:
-        # Ca 9 hinh cua ban QMI, ghi vao paper/paper1_qmi/figs_revision/
-        # (make_qmi_zip.py lay o do truoc paper1/): khong dung hinh ban TETC.
-        print("Sinh hinh cho ban QMI cua paper 1")
-        for fn in (figure4, figure5, figure6, figure7, figure8, figure9,
-                   figure10, figure11, figure12):
-            fn(qmi=True)
-        print("Xong.")
-        raise SystemExit(0)
-    print("Sinh hinh cho ban revision paper 1")
-    figure4()
-    figure5()
-    figure6()
-    figure7()
-    figure8()
-    figure9()
-    figure10()
-    figure11()
-    figure12()
+    # Ca 9 hinh cua ban QMI, ghi vao paper/paper1_qmi/figs_revision/.
+    # Co --qmi hay khong deu nhu nhau (giu co de lenh cu van chay).
+    print("Sinh hinh cho ban QMI cua paper 1")
+    for fn in (figure4, figure5, figure6, figure7, figure8, figure9,
+               figure10, figure11, figure12):
+        fn(qmi=True)
     print("Xong.")

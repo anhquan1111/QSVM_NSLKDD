@@ -260,7 +260,7 @@ python runners/make_paper1_figures.py
 
 > ⛔ **Cảnh báo quan trọng.** Mọi hình trong `results/*/c3_multirun/`, `c4_multirun/`,
 > `data/*/processed_data/` đều là **của code cũ** — 5 seed, tune bất đối xứng, chưa có
-> RF/XGBoost. **Không được dùng.** Chỉ dùng `paper/paper1/figs_revision/`.
+> RF/XGBoost. **Không được dùng.** Chỉ dùng `paper/paper1/figs_revision/` (thư mục này gỡ khỏi repo 09-12-2026, bản sao ở Google Drive `SaoLuu/QSVM_NSLKDD_paper1_TETC`; hình bản QMI ở `paper/paper1_qmi/figs_revision/`).
 > Thư mục `reports/` chứa hình cũ đã được **gỡ khỏi repo** vì lý do này (còn trong lịch sử git).
 
 Ba hình sơ đồ (mạch ZZ, bản đồ đóng góp, pipeline) đã bỏ khỏi bản thảo để lọt giới hạn trang —

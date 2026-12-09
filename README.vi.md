@@ -57,7 +57,7 @@ liệu thô, và báo lỗi thẳng nếu lệch:
 ```bash
 python runners/audit_c4.py              # 100/100  mọi thống kê công bố
 python runners/audit_figures.py         #  36      mọi con số vẽ trên hình
-python runners/audit_prose.py           # 134/134  mọi con số viết trong câu văn bài báo
+python runners/audit_wording_r3.py      #   0      lỗi cách dùng chữ trong câu văn bài báo
 python runners/verify_lemma1.py         #  15/15   khai triển nhân, đối chiếu nhân chính xác
 python runners/verify_noise10.py        #  40/40   phép kiểm nhiễu 10 run, kèm ngưỡng Holm
 
@@ -119,14 +119,14 @@ runners/                   Mỗi script một việc
   ├── run_gram_concentration.py   Đo độ tập trung ma trận Gram
   ├── run_hardware_kernel.py      Đường chạy trên QPU thật (đã thử --dry-run)
   ├── make_paper1_figures.py      Sinh chín hình của bài
-  └── make_overleaf_zip.py        Đóng gói bản thảo để tải lên Overleaf
+  └── make_qmi_zip.py            Đóng gói bản thảo để tải lên Overleaf
 
 configs/c4_protocol.json   Giao thức đã đóng băng: seed, lưới N, quy tắc lồng nhau
 data/    { nslkdd/, unsw/ }   dữ liệu thô + đã tiền xử lý
 models/  { nslkdd/, unsw/ }   transformer đã fit (joblib) + ma trận Gram (npy)
 results/ { nslkdd/, unsw/ }   artifact JSON/CSV  ← nguồn của mọi con số trong bài
 
-paper/paper1/              Mã nguồn bản thảo (có README riêng)
+paper/paper1_qmi/          Mã nguồn bản thảo (có README riêng)
 paper/paper2/              Bài thứ hai, bản nộp tháng 8-2026
 paper/paper2_rebuild/      Bài thứ hai, bản đang được phản biện
 scripts/                   Tiện ích đóng gói và dọn dẹp
@@ -147,10 +147,10 @@ docs/                      Báo cáo revision, thư reviewer, danh mục code b�
 
 ### Hình nào KHÔNG được dùng
 
-Chỉ hình trong **`paper/paper1/figs_revision/`** là của bản hiện tại. Hình nằm trong
+Chỉ hình trong **`paper/paper1_qmi/figs_revision/`** là của bản hiện tại. Hình nằm trong
 `results/*/c3_multirun/`, `results/*/c4_multirun/` hay `data/*/processed_data/` đều do giao
 thức **cũ** sinh ra — 5 seed, tune bất đối xứng, chưa có RF/XGBoost — và **mâu thuẫn với
-bài**. Xem `paper/paper1/figs_revision/MANIFEST.md` để biết xuất xứ từng hình.
+bài**. `runners/audit_figures.py` ghi file nguồn của từng hình.
 
 > **Về dung lượng.** Cache ma trận nhân (`results/*/{c3,c4}_revision/cache/`) **không** nằm
 > trong repo — 1,7 GB và sinh lại được. Notebook tự tính lại khi thiếu, và mọi bộ kiểm ở trên
@@ -188,6 +188,4 @@ Tác giả: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen,
 Quan Tran Anh Vo (tác giả liên hệ). Đề tài T2026-02-10TN, Trường Đại học Bách khoa —
 Đại học Đà Nẵng.
 
-Báo cáo revision đầy đủ và thư trả lời từng ý reviewer:
-[docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md) ·
-[paper/paper1/response_letter.tex](paper/paper1/response_letter.tex)
+Báo cáo revision đầy đủ: [docs/BAO_CAO_REVISION.md](docs/BAO_CAO_REVISION.md)

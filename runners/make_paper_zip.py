@@ -6,7 +6,7 @@
 
 May nay khong co LaTeX nen bai phai compile tren Overleaf.
 
-Dung lai ba phep tu kiem cua `make_overleaf_zip.py`:
+Ba phep tu kiem (truoc nam trong `make_overleaf_zip.py`, da go 09-12):
   1. goi phai co DUNG MOT file mang \\documentclass;
   2. moi \\input tro toi mot file CO TRONG GOI;
   3. moi \\includegraphics cung vay.
@@ -19,16 +19,117 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+import io
+import re
+import zipfile
 
-from make_overleaf_zip import (  # noqa: E402
-    check_graphics_resolve,
-    check_inputs_resolve,
-    check_one_documentclass,
-    graphics_of,
-    inputs_recursive,
-    write_zip,
-)
+# 09-12: sau phep kiem duoi day truoc nam trong make_overleaf_zip.py (dong goi
+# ban TETC cua Paper 1); file do da go cung paper/paper1/, nen chep sang day.
+BS = chr(92)
+
+
+def strip_comments(text: str) -> str:
+    """Bo phan sau dau % chua duoc escape. Mot cau chu thich nhac toi
+    \\documentclass khong duoc tinh la mot tai lieu that."""
+    return re.sub(r"(?<!" + BS + BS + r")%.*", "", text)
+
+
+def inputs_recursive(path: Path, seen: set[Path],
+                     base: Path) -> list[Path]:
+    out: list[Path] = []
+    text = io.open(path, encoding="utf-8").read()
+    # LaTeX phan giai \input theo thu muc TAI LIEU CHINH, khong theo thu muc
+    # cua file chua lenh -- nen \input{figs_revision/x} viet trong sections/
+    # van tro toi paper/paper1/figs_revision/x.
+    for t in re.findall(BS + BS + r"input\{([^}]*)\}", text):
+        for cand in (base / t, base / (t + ".tex"),
+                     path.parent / t, path.parent / (t + ".tex")):
+            if cand.exists():
+                if cand not in seen:
+                    seen.add(cand)
+                    out.append(cand)
+                    out += inputs_recursive(cand, seen, base)
+                break
+        else:
+            print(f"  CANH BAO: khong tim thay \\input{{{t}}}")
+    return out
+
+
+def graphics_of(files: list[Path], base: Path) -> list[Path]:
+    out: list[Path] = []
+    for f in files:
+        text = io.open(f, encoding="utf-8").read()
+        for g in re.findall(BS + BS + r"includegraphics(?:\[[^\]]*\])?\{([^}]*)\}",
+                            text):
+            p = base / g
+            if not p.exists() and not p.suffix:
+                p = p.with_suffix(".pdf")
+            if p.exists():
+                if p not in out:
+                    out.append(p)
+            else:
+                print(f"  CANH BAO: thieu hinh {g}")
+    return out
+
+
+def write_zip(zip_path: Path, files: list[Path], head: str, tail: str = "",
+              *, base: Path) -> None:
+    listing = []
+    with zipfile.ZipFile(zip_path, "w", zipfile.ZIP_DEFLATED) as z:
+        for f in files:
+            arc = f.relative_to(base).as_posix()
+            # Dong nhat ve LF: checkout tren Windows co the cho CRLF con
+            # Overleaf chay Linux.
+            if f.suffix == ".tex":
+                z.writestr(arc, f.read_bytes().replace(b"\r\n", b"\n"))
+            else:
+                z.write(f, arc)
+            listing.append(f"- `{arc}`  ({f.stat().st_size / 1024:.0f} KB)")
+        z.writestr("README.md", head + "\n".join(listing) + "\n" + tail)
+
+
+def check_one_documentclass(zip_path: Path) -> bool:
+    """Overleaf chon Main document bang cach do \\documentclass. Goi co hai file
+    nhu vay thi no co the chon nham -- dung cai loi da xay ra."""
+    with zipfile.ZipFile(zip_path) as z:
+        hits = [n for n in z.namelist() if n.endswith(".tex")
+                and re.search(BS + BS + r"documentclass",
+                              strip_comments(z.read(n).decode("utf-8")))]
+    if len(hits) != 1:
+        print(f"  LOI: {zip_path.name} co {len(hits)} file \\documentclass: {hits}")
+        return False
+    return True
+
+
+def check_inputs_resolve(zip_path: Path) -> bool:
+    """Moi \\input trong goi phai tro toi mot file CO TRONG GOI. Day chinh la
+    phep kiem bat duoc 'File preamble.tex not found'."""
+    ok = True
+    with zipfile.ZipFile(zip_path) as z:
+        names = set(z.namelist())
+        for n in sorted(x for x in names if x.endswith(".tex")):
+            for t in re.findall(BS + BS + r"input\{([^}]*)\}",
+                                z.read(n).decode("utf-8")):
+                if t not in names and t + ".tex" not in names:
+                    print(f"  LOI: {zip_path.name}: {n} goi \\input{{{t}}} "
+                          f"nhung goi khong co file do")
+                    ok = False
+    return ok
+
+
+def check_graphics_resolve(zip_path: Path) -> bool:
+    ok = True
+    with zipfile.ZipFile(zip_path) as z:
+        names = set(z.namelist())
+        for n in sorted(x for x in names if x.endswith(".tex")):
+            for g in re.findall(BS + BS + r"includegraphics(?:\[[^\]]*\])?\{([^}]*)\}",
+                                z.read(n).decode("utf-8")):
+                if g not in names and not any(
+                        g + ext in names for ext in (".pdf", ".png", ".jpg")):
+                    print(f"  LOI: {zip_path.name}: thieu hinh {g}")
+                    ok = False
+    return ok
+
 
 ROOT = Path(__file__).resolve().parents[1]
 

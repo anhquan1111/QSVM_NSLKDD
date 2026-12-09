@@ -163,7 +163,19 @@ def get_spec(dataset) -> DatasetSpec:
 
 
 def read_table(path: Path):
-    return pd.read_parquet(path) if str(path).endswith(".parquet") else pd.read_csv(path)
+    """Doc .parquet hoac .csv. Thieu file .csv thi doc ban nen `<ten>.csv.gz` neu co.
+
+    Repo cong khai cua Paper 1 chi giu ban nen cua cac file CSV lon (tap train
+    NSL-KDD 74 MB -> 4,5 MB), noi dung giong het.
+    """
+    path = Path(path)
+    if str(path).endswith(".parquet"):
+        return pd.read_parquet(path)
+    if not path.exists():
+        gz = path.with_name(path.name + ".gz")
+        if gz.exists():
+            return pd.read_csv(gz)
+    return pd.read_csv(path)
 
 
 def find_project_root(start: Path | str | None = None) -> Path:

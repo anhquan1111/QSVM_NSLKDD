@@ -42,13 +42,13 @@ out.to_csv(os.path.join(RES, "ref_arm_paired.csv"), index=False)
 print("\nghi results/ref_arm_paired.csv")
 
 # ---- 13/09: xuat bang + macro cho bai (mot cho o cho moi con so cua nhanh tham chieu) ----
-TAB = os.path.join(HERE, "..", "paper", "paper1", "tables")
+# 09-12: ban TETC (paper/paper1) da go; bang ref_arm.tex cua ban QMI do make_qmi_tables.py sinh,
+# o day chi con macro so lieu.
+TAB = os.path.join(HERE, "..", "paper", "paper1_qmi", "tables")
 mean = w.groupby("n_train")[cols].mean()
 def dl(b, n):
     r = out[(out.baseline == b) & (out.n_train == n)].iloc[0]
     return r
-def fmt_delta(r):
-    return f"{r.delta:+.4f}\\ [{r.lo:+.4f},{r.hi:+.4f}]"
 def fmt_delta_short(r):
     return f"{r.delta:+.4f}$ $[{r.lo:+.4f},\\,{r.hi:+.4f}]"
 xgb = mean["all122:XGBoost"]; peakN = int(xgb.idxmax())
@@ -62,22 +62,5 @@ macros = "\n".join([
     "\\newcommand{\\refArmDeltaXgbTenK}{%s}" % fmt_delta_short(dl("all122:XGBoost", 10000)),
     "\\newcommand{\\refArmDeltaRfTenK}{%s}" % fmt_delta_short(dl("all122:RandomForest", 10000)),
     ""])
-open(os.path.join(TAB, "ref_arm_macros.tex"), "w").write(macros)
-lines = [
-    "%% Sinh boi runners/make_ref_arm_table.py tu results/nslkdd/c4_revision/ref_arm_fullfeat.csv (%d run). KHONG sua tay." % len(complete),
-    "\\begin{table*}[t]", "\\centering",
-    "\\caption{Reference arm outside the paired protocol: XGBoost and random forest trained on all $122$",
-    " one-hot features, on the same nested subsets, seeds and full KDDTest$^+$ as the sweep of",
-    " Fig.~\\ref{fig:learning-curve}, natural prior, tuned per $N$ with the grids of Sec.~\\ref{sec:setup}.",
-    " Mean macro-$F_1$ over %d runs, and the paired difference \\QSVM{} $-$ full-feature model with a" % len(complete),
-    " $t$-based $95\\%$ CI. Not part of any Holm family.}",
-    "\\label{tab:ref-arm}", "\\footnotesize", "\\setlength{\\tabcolsep}{3pt}",
-    "\\begin{tabular}{@{}r rr rr l l@{}}", "\\toprule",
-    " & \\QSVM{} & XGB, $4$-d & XGB, $122$-d & RF, $122$-d & $\\Delta$ vs XGB $122$-d & $\\Delta$ vs RF $122$-d \\\\",
-    "$N$ & \\multicolumn{4}{c}{mean macro-$F_1$} & \\multicolumn{2}{c}{mean $[95\\%$ CI$]$} \\\\", "\\midrule"]
-for n in mean.index:
-    r = mean.loc[n]
-    lines.append(f"{int(n)} & {r['QSVM_ZZ']:.4f} & {r['XGBoost']:.4f} & {r['all122:XGBoost']:.4f} & {r['all122:RandomForest']:.4f} & ${fmt_delta(dl('all122:XGBoost', n))}$ & ${fmt_delta(dl('all122:RandomForest', n))}$ \\\\")
-lines += ["\\bottomrule", "\\end{tabular}", "\\end{table*}", ""]
-open(os.path.join(TAB, "ref_arm.tex"), "w").write("\n".join(lines))
-print("ghi tables/ref_arm.tex + ref_arm_macros.tex")
+open(os.path.join(TAB, "ref_arm_macros.tex"), "w", encoding="utf-8").write(macros)
+print("ghi paper/paper1_qmi/tables/ref_arm_macros.tex")
