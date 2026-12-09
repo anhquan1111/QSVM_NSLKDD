@@ -341,6 +341,7 @@ def main() -> int:
 
     for name, text in (("requirements.txt", REQUIREMENTS), ("README.md", README),
                        ("LICENSE", LICENSE),
+                       (".gitattributes", "* -text\n"),
                        (".gitignore", "__pycache__/\n*.pyc\n.venv/\n"
                         "models/*/qsvm_cache/\nresults/*/*/cache/*.npy\n")):
         io.open(dest / name, "w", encoding="utf-8").write(text)
