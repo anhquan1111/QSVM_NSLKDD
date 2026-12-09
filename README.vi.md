@@ -190,4 +190,4 @@ Tác giả: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen,
 Quan Tran Anh Vo (tác giả liên hệ). Đề tài T2026-02-10TN, Trường Đại học Bách khoa —
 Đại học Đà Nẵng.
 
-Code, kết quả và bộ kiểm của Bài 1: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.0).
+Code, kết quả và bộ kiểm của Bài 1: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.1).

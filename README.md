@@ -195,4 +195,4 @@ Authors: Minh Tuan Pham, Phuc Hao Do, Nguyen Nang Hung Van, Quang Anh Nguyen, an
 Quan Tran Anh Vo (corresponding author). Supported by The University of Danang — University
 of Science and Technology, project T2026-02-10TN.
 
-Paper 1 code, results and audits: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.0).
+Paper 1 code, results and audits: <https://github.com/anhquan1111/qmi2026-qsvm-regime-benchmark> (tag v1.1).
