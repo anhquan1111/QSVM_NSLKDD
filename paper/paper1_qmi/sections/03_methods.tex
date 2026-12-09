@@ -80,11 +80,16 @@ scaled vector $\bm{z}\in[0,\pi]^n$. The classical baselines are a linear, a degr
 polynomial and an RBF support vector machine, a random forest and XGBoost; they receive the same
 $n$ principal components, standardised instead of scaled to $[0,\pi]$. The comparison therefore
 ranks learners on one fixed embedding. We report XGBoost and a random forest on all one-hot
-features separately, as a reference outside the paired protocol (Sec.~\ref{sec:res-n}).
+features separately, as a reference outside the shared embedding and its Holm families
+(Sec.~\ref{sec:res-n}).
 
-No transformer is fitted on test records. In the training-set-size sweeps, feature selection,
-projection and scaling are refitted on the training subset at every $N$ and in every run, so no
-representation uses more data than the classifier it feeds. The entanglement comparison, the
+No transformer is fitted on test records. Before these steps, the numeric fields are min--max
+scaled to $[0,1]$ once, with a scaler fitted on the whole training partition without labels. In
+the training-set-size sweeps, feature selection, projection and scaling to $[0,\pi]$ are refitted
+on the training subset at every $N$ and in every run; test coordinates outside $[0,\pi]$ are
+clipped to it. These transformers are fitted on the whole subset before the cross-validation
+that selects the hyper-parameters, so the validation folds take part in feature selection and
+projection (Sec.~\ref{sec:limits}). The entanglement comparison, the
 shift experiments, the width sweep and the noise check use one set of transformers, fitted once
 on the whole of KDDTrain$^+$ and then applied to their training and test records.
 
@@ -95,7 +100,7 @@ feature selection refitted inside each fold; the smallest $K$ within $0.01$ of t
 kept. On NSL-KDD this gives $K=20$ (macro-$F_1$ $0.9534$, against $0.9600$ at $K=100$), and on
 UNSW-NB15 it gives $K=35$ ($0.8813$, against $0.8896$ at $K=100$).
 
-The width $n$ is chosen before any classifier is trained, by a lexicographic rule with no
+The width $n$ is chosen before any of the benchmarked classifiers is trained, by a lexicographic rule with no
 weights. Let $\mathcal{N}=\{2,\dots,10\}$, let $V(n)$ be the cumulative explained variance of
 the first $n$ components, and let $\mathrm{KTA}(n)$ be the kernel--target alignment
 \cite{cristianini2002} of the \ZZ{} Gram matrix $G$ with the binary labels
@@ -198,7 +203,8 @@ false verdict.
 Sec.~\ref{sec:regime-mult} therefore also counts the verdicts under Benjamini--Hochberg
 \cite{benjamini1995} and Holm over the whole map. With ten runs the smallest attainable two-sided Wilcoxon $p$ is
 $2/2^{10}=0.00195$. Correlations are reported with Fisher-$z$ intervals, and two correlations
-are compared with a $z$ test on their Fisher transforms.
+are compared with a $z$ test on their Fisher transforms; this test treats them as independent,
+which they are not, so we use it only descriptively.
 
 \subsection{Implementation and reproducibility}\label{sec:repro}
 

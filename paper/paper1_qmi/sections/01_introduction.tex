@@ -35,7 +35,7 @@ This paper is an empirical benchmark. We introduce no new kernel or algorithm an
 a quantum advantage. We ask under which conditions a four-qubit \ZZ{} kernel SVM differs
 significantly from classical learners given the same input, and we report the conditions
 where it does not. The protocol varies one factor at a time. The circuit width is fixed by a
-rule that charges for two-qubit gates, before any classifier is trained. The entangling layer
+rule that charges for two-qubit gates, before any of the benchmarked classifiers is trained. The entangling layer
 is compared with an otherwise identical circuit without it. The test distribution is shifted
 in four ways. The training-set size is swept from $10^2$ to $10^4$ records under the natural
 class prior and under a pool enriched in rare attacks. Every comparison is paired over ten
@@ -44,9 +44,9 @@ for multiple comparisons, and scores are computed on the official test sets, wit
 test records that duplicate training records. UNSW-NB15 serves as a second dataset.
 
 The results form a map of verdicts. In the $42$ comparisons of the training-set-size sweep
-under the natural prior, $11$ favour the quantum kernel, $9$ favour a classical baseline and
+under the natural prior, $11$ favour the quantum kernel, $9$ favour a baseline and
 $22$ are inconclusive; over all $109$ controlled comparisons the counts are $20$, $21$ and $68$.
-Under a Benjamini--Hochberg correction over all $109$, three classical verdicts become
+Under a Benjamini--Hochberg correction over all $109$, three verdicts favouring a baseline become
 inconclusive and every verdict favouring the quantum kernel remains. Within the map:
 
 \begin{itemize}

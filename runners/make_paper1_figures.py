@@ -72,7 +72,7 @@ DELTA_JITTER = [0.895, 0.963, 1.035, 1.115]
 VERDICT_STYLE = {
     "QSVM-favorable":      dict(color=BLUE,    marker="^", ms=8.0, label="QSVM-favorable"),
     "inconclusive":        dict(color=NEUTRAL, marker="o", ms=6.0, label="Inconclusive"),
-    "classical-favorable": dict(color=ORANGE,  marker="v", ms=8.0, label="Classical-favorable"),
+    "classical-favorable": dict(color=ORANGE,  marker="v", ms=8.0, label="Baseline-favorable"),
 }
 
 plt.rcParams.update({

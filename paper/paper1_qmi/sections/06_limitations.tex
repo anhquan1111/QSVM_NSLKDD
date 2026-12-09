@@ -61,6 +61,12 @@ UNSW-NB15 it made SVM-RBF stronger at large $N$ and removed most of the lead of 
 (Sec.~\ref{sec:res-unsw}). Cells against SVM-RBF at small $N$ on NSL-KDD, and at large $N$ on
 UNSW-NB15, therefore understate it.
 
+\emph{Model selection.} In the size sweeps, feature selection, projection and scaling were
+fitted on the whole training subset before the five-fold cross-validation that selects the
+hyper-parameters, so the validation folds took part in these steps. The test records did not.
+The selected hyper-parameters may still favour settings that suit a representation fitted with
+the validation records.
+
 \emph{Data.} Both datasets are older public benchmarks, and the task is binary throughout. R2L
 and U2R are evaluated as part of the attack class; the rare-class scores of
 Sec.~\ref{sec:res-rare} measure how often those records are detected as attacks, not whether

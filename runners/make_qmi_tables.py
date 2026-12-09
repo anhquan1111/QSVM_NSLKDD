@@ -91,7 +91,7 @@ def ref_arm() -> None:
 
     body = [
         r"\begin{table*}[t]", r"\centering",
-        r"\caption{Reference arm outside the paired protocol: XGBoost and random forest trained on all",
+        r"\caption{Reference arm outside the shared embedding: XGBoost and random forest trained on all",
         r"$122$ one-hot features, on the same nested subsets, seeds and full KDDTest$^+$ as",
         r"Fig.~\ref{fig:learning-curve}, natural prior, tuned per $N$. Mean macro-$F_1$ over",
         rf"{len(runs)} runs, and the paired difference \QSVM{{}} $-$ full-feature model with a $t$-based",

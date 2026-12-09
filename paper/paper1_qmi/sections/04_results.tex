@@ -170,7 +170,7 @@ the lead at $N=10^4$ does not.
 % So: results/nslkdd/c4_rbf_gamma/rbf_gamma_summary.csv, rbf_gamma_pairwise.csv
 % (runners/run_rbf_gamma.py, runners/analyze_rbf_gamma.py).
 \emph{Width of the RBF kernel.} Everywhere else $\gamma$ is left at its default. We tuned it
-jointly with $C$ at every $N$, over $\gamma=m/d$ with $m\in\{0.03,0.1,0.3,1,3,10,30\}$, where
+jointly with $C$ at every $N$, over $\gamma=m/(n\,\mathrm{Var}(\bm{x}))$ with $m\in\{0.03,0.1,0.3,1,3,10,30\}$, where
 $m=1$ is the default, under the same one-standard-error rule (smallest $\gamma$ first, then
 smallest $C$). Refitting with the default reproduced the scores of the retrained models exactly. Tuning
 $\gamma$ helps SVM-RBF only on small subsets. At $N=200$ its score rises from $0.7566$ to
@@ -205,7 +205,8 @@ $N=5000$ and $\refArmDeltaXgbTenK$ at $N=10^4$. Both intervals contain zero, so 
 difference was detected; the design has no equivalence margin and cannot show that the two
 models perform equally. Against the full-feature random forest, the interval excludes zero at
 $N=5000$ ($+0.0112$ $[+0.0052,+0.0171]$) and $N=10^4$ ($\refArmDeltaRfTenK$). Trained on the whole $125{,}973$-record partition, full-feature XGBoost
-reaches $0.804$ (Sec.~\ref{sec:protocol}), above every four-qubit result in this paper. The
+reaches $0.804$ (Sec.~\ref{sec:protocol}), above every four-qubit result of the training-size
+sweeps on the full test set. The
 reversal is thus a property of the shared four-component embedding. Given the raw record,
 XGBoost is not beaten by the four-qubit kernel at any size we tested.
 
@@ -260,7 +261,7 @@ $N=10^4$, and the difference shrinks to $+0.0071$ $[+0.0005,+0.0137]$
 ($p_{\mathrm{Holm}}=0.037$); under the best-mean rule it is inconclusive ($+0.0057$,
 $p_{\mathrm{Holm}}=0.064$), and at $N=2000$ and $N=5000$ it is inconclusive under both rules.
 Unlike on NSL-KDD, the default $\gamma$ is here the less favourable choice for SVM-RBF at
-large $N$. XGBoost has the higher mean at every size ($-0.0204$ at
+large $N$. XGBoost has the higher mean at every size ($-0.090$ at $N=100$, $-0.0204$ at
 $N=10^4$, significant), and the difference against either tree ensemble never changes sign.
 
 \subsection{Test records duplicated in the training data}\label{sec:res-dedup}
@@ -276,7 +277,8 @@ removed.
 
 For every model except XGBoost, the retrained models matched the stored results to within one
 test record in all $120$ UNSW-NB15 trainings (six sizes, ten runs, tuned and frozen arms) and in
-$244$ of the $260$ NSL-KDD trainings. We estimate the number of changed test predictions as
+$244$ of the $260$ NSL-KDD trainings (the $240$ of the two size sweeps and the $20$ of the
+entanglement comparison at $N=1000$). We estimate the number of changed test predictions as
 $|\Delta\mathrm{accuracy}|$ times the number of test records, a lower bound since changes in
 opposite directions cancel. In ten of the remaining sixteen NSL-KDD trainings (four runs at
 $N=10^4$ and one at $N=5000$, in both arms) the original training subset could not be rebuilt
@@ -355,7 +357,9 @@ simulation, by sampling with $512$ shots per kernel entry without noise, and by 
 $512$ shots under the noise model of \texttt{FakeManilaV2} (gate, readout and
 gate-duration-dependent relaxation errors). For the noisy case we transpiled the circuits to
 the backend's coupling map, which gives the \ZZ{} feature-map circuit $U_{\Phi}(\bm{x})$ $44$
-CNOT gates and depth $59$; the fidelity circuit composes two such circuits. The
+CNOT gates and depth $59$; the fidelity circuit composes two such circuits. In both sampled
+cases the training Gram matrix is symmetric with unit diagonal, and its negative eigenvalues
+are set to zero before training; the distances below are computed on these corrected matrices. The
 smaller training subset explains why the statevector scores below differ from those of
 Sec.~\ref{sec:res-ent}.
 
