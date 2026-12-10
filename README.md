@@ -182,7 +182,7 @@ qiskit-machine-learning 0.9 · Qiskit Aer 0.17.
 
 | | Focus | Status |
 |---|---|---|
-| **Paper 1** | Where is a quantum kernel worth its cost? | Revised and being prepared for journal submission |
+| **Paper 1** | Where is a quantum kernel worth its cost? | Submitted to **Quantum Machine Intelligence** (Springer) on 10-12-2026 |
 | **Paper 2** | How far can a quantum kernel's alert probabilities be trusted? | Under review at **Security and Privacy** (Wiley) since 23-09-2026 |
 
 Paper 2 is a calibration and reliability benchmark against Random Forest, XGBoost, an MLP

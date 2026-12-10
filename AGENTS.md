@@ -16,7 +16,7 @@ Pipeline chung:
 ### Ba bài báo (xem chi tiết trong `docs/`)
 | | Trọng tâm | Trạng thái | Doc |
 |---|---|---|---|
-| **Paper 1** | Hiệu năng theo regime (khi nào QSVM thắng SVM cổ điển) | IEEE TETC **từ chối 11-11-2026** (không nộp lại TETC). **Đang chuẩn bị nộp lại Quantum Machine Intelligence (Springer)**: bản `paper/paper1_qmi/`, kho code công khai `anhquan1111/qmi2026-qsvm-regime-benchmark` tag v1.0. Bản TETC cũ đã gỡ 09-12, sao lưu ở Google Drive `SaoLuu/QSVM_NSLKDD_paper1_TETC` | [docs/PAPER1_KE_HOACH_QMI.md](docs/PAPER1_KE_HOACH_QMI.md) |
+| **Paper 1** | Hiệu năng theo regime (khi nào QSVM thắng SVM cổ điển) | IEEE TETC **từ chối 11-11-2026** (không nộp lại TETC). **Đã nộp Quantum Machine Intelligence (Springer) 10-12-2026**, đang Technical Check (mã bài chờ email). Thứ tự tác giả mới: Van, Quan (liên hệ), Phúc Hảo, Quang Anh, Tuấn. Bản `paper/paper1_qmi/`, kho code công khai `anhquan1111/qmi2026-qsvm-regime-benchmark` tag v1.1. Bản TETC cũ đã gỡ 09-12, sao lưu ở Google Drive `SaoLuu/QSVM_NSLKDD_paper1_TETC` | [docs/PAPER1_KE_HOACH_QMI.md](docs/PAPER1_KE_HOACH_QMI.md) |
 | **Paper 2** | Độ tin cậy / calibration (vs RF, XGBoost) | IJNM desk-reject 05-09-2026; **nộp Security and Privacy (Wiley) 23-09-2026, đang chờ phản biện**. Bản nộp: `paper/paper2_rebuild/` (`paper/paper2/` là bản IJNM cũ) | [docs/PAPER2_overview.md](docs/PAPER2_overview.md) |
 | **Paper 3** | Bẫy chọn siêu tham số (tuning trap) trên UNSW-NB15 | **XONG**: được nhận EAI AICON 2026, camera-ready nộp 27-11, trình bày 5-12-2026. Không sửa nữa | `paper/paper3_aicon/` (chỉ trên máy, gitignore) |
 

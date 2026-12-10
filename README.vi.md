@@ -178,7 +178,7 @@ qiskit-machine-learning 0.9 · Qiskit Aer 0.17.
 
 | | Trọng tâm | Trạng thái |
 |---|---|---|
-| **Bài 1** | Nhân lượng tử đáng giá ở chế độ nào? | Đã sửa, đang chuẩn bị nộp tạp chí |
+| **Bài 1** | Nhân lượng tử đáng giá ở chế độ nào? | Đã nộp **Quantum Machine Intelligence** (Springer) ngày 10-12-2026 |
 | **Bài 2** | Xác suất cảnh báo của QSVM đáng tin tới đâu? | Đang được phản biện tại **Security and Privacy** (Wiley) từ 23-09-2026 |
 
 Bài 2 đo độ tin cậy và calibration, đối chiếu với Random Forest, XGBoost, một MLP và
